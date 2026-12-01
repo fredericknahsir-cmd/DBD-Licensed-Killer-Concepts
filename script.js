@@ -84,6 +84,61 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Michael Afton",
+    franchise: "Five Nights at Freddy's",
+    creatorCredit: "Design by @ChloeImagination on Twitter",
+    category: "game",
+    costumes: [
+      {
+        label: "Default (Security Corpse)",
+        description: "A security guard who works at Freddy Fazbear's Pizza with the stench of decay on him and dark history following.",
+        image: "Michael Afton Default.jpg"
+      },
+
+      {
+        label: "Very Rare (Determind Guard)",
+        description: "A man who is determined to find the truth about the animatronics and his family.",
+        image: "Michael Afton Very Rare 1.png"
+      },
+
+      {
+        label: "Very Rare (Living in Shadows)",
+        description: "After freeing his sister he began to hide away due to his horrible deformed body and the guilt of his actions.",
+        image: "Michael Afton Very Rare 2.png"
+      },
+
+      {
+        label: "Very Rare (Foxy Bully)",
+        description: "Once a carefree and mean boy that caused the death of his brother to a man still haunted by the guilt of his actions and the loss of his brother.",
+        image: "Michael Afton Very Rare 4.jpg"
+      },
+
+      {
+        label: "Very Rare (Brave Volunteer)",
+        description: "Now a Fazbear entrepreneur, he is now in charge of lawsuits, entertainment and the evil that resides in the shadows.",
+        image: "Michael Afton Very Rare 3.jpg"
+      },
+
+      {
+        label: "Legendary (Mike Schmitt)",
+        description: "He took a job at Freddy's not knowing how it connected to his brothers kidnapper.",
+        image: "Michael Afton Legendary 1.jpg"
+      },
+
+      {
+        label: "Legendary (Michael Afton)",
+        description: "The son of a ruthless killer with an equally sadist personality.",
+        image: "Michael Afton Legendary 2.jpg"
+      },
+
+      {
+        label: "Legendary (Vanessa Afton)",
+        descriptions: "Daughter of the killer of Freddy's who has forfeit her fathers ways and wishes to move on from the past.",
+        image: "Michael Afton Legendary 3.jpg"
+      }
+    ]
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
@@ -119,14 +174,19 @@ function renderKillers(filter = "all") {
           <span class="franchise-badge">${escapeHtml(killer.franchise)}</span>
         </div>
         <div class="card-content">
+          ${killer.creatorCredit ? `
+            <p class="creator-credit">${escapeHtml(killer.creatorCredit)}</p>
+          ` : ""}
           <div class="killer-title">
             <h2>${escapeHtml(killer.name)}</h2>
             <span>${escapeHtml(killer.franchise)}</span>
           </div>
-          <div class="power-box">
-            <h3>Power: ${escapeHtml(killer.powerName)}</h3>
-            <p>${escapeHtml(killer.powerDescription)}</p>
-          </div>
+          ${killer.powerName && killer.powerDescription ? `
+            <div class="power-box">
+              <h3>Power: ${escapeHtml(killer.powerName)}</h3>
+              <p>${escapeHtml(killer.powerDescription)}</p>
+            </div>
+          ` : ""}
           <div class="costume-section">
             <label>Costumes</label>
             <div class="costume-buttons"></div>

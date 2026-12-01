@@ -128,6 +128,11 @@ body {
   color: #a1a1aa;
 }
 
+.creator-credit {
+  font-size: 0.85rem;
+  color: #a1a1aa;
+}
+
 .power-box {
   background: #1f1f24;
   border-left: 3px solid #dc2626;
