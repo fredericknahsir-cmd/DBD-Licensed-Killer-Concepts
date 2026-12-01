@@ -198,7 +198,28 @@ const killers = [
       image: "Chainsaw Man Viceral.jpg"
     },
    ]
-  }
+  },
+  {
+    name: "The Miner",
+    franchise: "My Bloody Valentine",
+    category: "movie",
+    powerName:"Miner massacre",
+    powerdescription: 
+      "Harry warden can use his pickaxe by throwing it impaling them but also losing his weapon until retrieved and can move to any mine shaft in the map all while adjusting his respirator to gain haste and undetectable.",
+      costumes: [
+        {
+          label: "Default (Coal Miner)",
+          description: "He witnessed his father's death by a miner who was trapped in his mines and ate his fellow miners, years later donned the headlamp himself and delved to insanity.",
+          image: "Harry Warden Default.jpg"
+        },
+
+        {
+          label: "Very Rare (New Era Miner)",
+          description: "Haunted by the massacre he witnessed, he took his tormentors mantle and became a miner himself, but with a more modern look.",
+          image: "Harry Warden Very Rare.jpg"
+        }
+      ]
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
