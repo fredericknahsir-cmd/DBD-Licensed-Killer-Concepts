@@ -14,36 +14,76 @@ const killers = [
         image: "Ink Demon Default.jpg"
       },
       {
-        label: "Uncomplete Form",
+        label: "Very Rare  (Uncomplete Form)",
         description: "A uncomplete but still grinning form of the lord of the dark Puddles.",
         image: "Ink Demon Very Rare 2.png"
       },
 
       {
-        label: "Royale Attire",
+        label: "Very Rare  (Royale Attire)",
         description: "a tux and tie for the Ink Demon to battle amoung his subjects.",
         image: "Ink Demon Very Rare.jpg"
       },
 
       {
-        label: "First Attempt",
+        label: "Very Rare (First Attempt)",
         description: "A first attempt at creating life like characters, but it was too deformed to be used.",
         image: "Ink Demon Very Rare 3.png"
       },
 
       {
-        label: "Evolved Form",
+        label: "Legendary (Evolved Form)",
         description: "When the cycle was held in place for too long, the Ink Demon evolved into a more demonic and powerful form.",
         image: "Ink Demon Legendary.webp"
       },
 
       {
-        label: "Cartoon Facade",
+        label: " Viceral (Cartoon Facade)",
         description: "A cartoonish appearance for the Ink Demon, resembling the original posterboy design with a terrifying twist inside.",
         image: "Ink Demon Viceral.png"
-      }
+      },
     ]
-  }
+  },
+  {
+    name: "The Candyman",
+    franchise: "Candyman",
+    category: "movie",
+    powerName: "Say my Name",
+    powerDescription:
+      "The Candyman can summon bees to attack survivors to inflict them with hemorage and can teleport to any mirror in the map.",
+    costumes: [
+
+      {
+        label: "Default (Urban legend)",
+        description: "Artist from the 19th century murdered by a lynch mob for love.",
+        image: "Candyman Default.jpg"
+      },
+
+      {
+        label: "Very Rare (Farewell to Flesh)",
+        description: "Sleeker, more tailored clothing for the Candyman, representing his heritage and obsession of his bloodline.",
+        image: "Candyman Very Rare 2.jpg"
+      },
+
+      {
+        label: "Very Rare (Day of the Dead)",
+        description: "He desired to claim his descendent so she may join him in the afterlife while preserving his legacy.",
+        image: "Candyman Very Rare.jpg"
+      },
+
+      {
+        label: "Legendary (Sherman Fields)",
+        description: "A Cabrini-Green resident beaten to death by police over rumors of razor blades in candy.",
+        image: "Candyman Legendary 2.jpg"
+      },
+
+      {
+        label: "Legendary (Anthony McCoy)",
+        description: "His research for his art exhibit and a bee sting trigger a physical and psychological decline marked by obsession, a worsening hand wound, and supernatural transformation.",
+        image: "Candyman Legendary.jpg"
+      },
+    ]
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
