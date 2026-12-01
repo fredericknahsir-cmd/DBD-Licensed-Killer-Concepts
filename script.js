@@ -196,7 +196,7 @@ const killers = [
       label: "Viceral (True Chainsaw)",
       description: "The true form of the chainsaw devil with intestines like a scarf, and armor to protect itself with a massive stature.",
       image: "Chainsaw Man Viceral.jpg"
-    }
+    },
    ]
   }
 ];
