@@ -134,9 +134,9 @@ const killers = [
 
       {
         label: "Legendary (Vanessa Afton)",
-        descriptions: "Daughter of the killer of Freddy's who has forfeit her fathers ways and wishes to move on from the past.",
+        description: "Daughter of the killer of Freddy's who has forfeit her fathers ways.",
         image: "Michael Afton Legendary 3.jpg"
-      }
+      },
     ]
   }
 ];
