@@ -204,8 +204,8 @@ const killers = [
     franchise: "My Bloody Valentine",
     category: "movie",
     powerName:"Miner massacre",
-    powerdescription: 
-      "Harry warden can use his pickaxe by throwing it impaling them but also losing his weapon until retrieved and can move to any mine shaft in the map all while adjusting his respirator to gain haste and undetectable.",
+    powerDescription:
+    "Harry warden can use his pickaxe by throwing it impaling them but also losing his weapon until retrieved and can move to any mine shaft in the map all while adjusting his respirator to gain haste and undetectable.",
       costumes: [
         {
           label: "Default (Coal Miner)",
