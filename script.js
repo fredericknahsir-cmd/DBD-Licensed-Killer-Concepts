@@ -138,7 +138,34 @@ const killers = [
         image: "Michael Afton Legendary 3.jpg"
       },
     ]
-  }
+  },
+  {
+    name: "The Myth",
+    franchise: "Slenderman",
+    category: "internet",
+    powerName: "Slender sickness",
+    powerDescription:
+      "Slenderman's eight pages are scattered, collect them to teleport faster and build up the paranoia and sickness in survivors to make them easier to catch.",
+      costumes: [
+        {
+          label: "Default (Slenderman)",
+          description: "A tall, faceless humanoid with tentacle-like appendages and a dark suit.",
+          image: "Slenderman Default.jpg"
+        }, 
+        
+        {
+          label: "Rare Chest Piece (The Arrival)",
+          description: "A red tie representing the blood that has and will be shed by his victims",
+          image: "Slenderman Rare Chest Piece.jpg"
+        },
+
+        {
+          label: "Very Rare (The Faceless)",
+          description: "A more terrifying version of the Slenderman with a more defined face and a more terrifying presence.",
+          image: "Slenderman Very Rare.png"
+        },
+      ]
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
