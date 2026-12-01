@@ -166,6 +166,39 @@ const killers = [
         },
       ]
   },
+  {
+    name: "The Chainsaw Devil",
+    franchise: "Chainsawman",
+    category: "TV",
+    powerName: "Chainsaw Frenzy",
+    powerDescription:
+      "Chainsawman can go into a mad and crazed frenzy able to dash across areas but be able to stop and change course and slash survivors.",
+      costumes: [
+        {
+          label: "Default (Public safety Devil Hunter)",
+          description: "A man who has made a contract with a devil to become a devil himself.",
+          image: "Chainsaw Man Default.png"
+        },
+
+       { 
+      label: "Rare (PSDH Jacket)",
+      description: "A jacket that represents the public safety devil hunters and their mission to protect the public from devils.",
+      image: "Chainsaw Man Rare 2.webp"
+    },
+
+    {
+      label: "Very Rare (Pochita's Contract)",
+      description: "He merged with his friend to make his dreams come true and kill the zombie devils surrounding him.",
+      image: "Chainsaw Man Very Rare.jpg"
+    },
+
+    {
+      label: "Viceral (True Chainsaw)",
+      description: "The true form of the chainsaw devil with intestines like a scarf, and armor to protect itself with a massive stature.",
+      image: "Chainsaw Man Viceral.jpg"
+    }
+   ]
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
