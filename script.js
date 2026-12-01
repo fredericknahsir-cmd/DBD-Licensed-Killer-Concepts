@@ -50,7 +50,7 @@ const killers = [
     category: "movie",
     powerName: "Say my Name",
     powerDescription:
-      "The Candyman can summon bees to attack survivors to inflict them with hemorage and can teleport to any mirror in the map.",
+      "The Candyman can summon bees to attack survivors to inflict them with hemorage any where on the map and can teleport to any mirror in the map.",
     costumes: [
 
       {
