@@ -168,13 +168,9 @@ body {
 
 .costume-buttons {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.costume-buttons-vertical {
   flex-direction: column;
   align-items: stretch;
+  gap: 0.5rem;
 }
 
 .costume-btn {

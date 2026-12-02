@@ -330,7 +330,7 @@ function renderKillers(filter = "all") {
           ` : ""}
           <div class="costume-section">
             <label>Costumes</label>
-            <div class="costume-buttons${killer.name === "The Cartoon" ? " costume-buttons-vertical" : ""}"></div>
+            <div class="costume-buttons"></div>
             <p class="costume-desc">${escapeHtml(firstCostume.description)}</p>
             <label class="image-upload">
               Upload costume image
