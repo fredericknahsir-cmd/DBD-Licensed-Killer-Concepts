@@ -155,7 +155,7 @@ const killers = [
         
         {
           label: "Rare Chest Piece (The Arrival)",
-          description: "A red tie representing the blood that has and will be shed by his victims",
+          description: "A red tie representing the blood that has and will be shed from his victims",
           image: "Slenderman Rare Chest Piece.jpg"
         },
 
@@ -209,7 +209,7 @@ const killers = [
       costumes: [
         {
           label: "Default (Coal Miner)",
-          description: "He witnessed his father's death by a miner who was trapped in his mines and ate his fellow miners, years later donned the headlamp himself and delved to insanity.",
+          description: "He witnessed his father's death by a miner who was trapped in his mines and ate his fellow workers, years later donned the headlamp himself and delved into insanity.",
           image: "Harry Warden Default.jpg"
         },
 
@@ -246,7 +246,7 @@ const killers = [
           image: "Homelander Legendary.jpg"
         },
       ]
-  }
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
