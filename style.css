@@ -172,6 +172,11 @@ body {
   gap: 0.5rem;
 }
 
+.costume-buttons-vertical {
+  flex-direction: column;
+  align-items: stretch;
+}
+
 .costume-btn {
   background: #27272a;
   color: #e4e4e7;

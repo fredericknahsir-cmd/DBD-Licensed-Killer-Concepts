@@ -14,13 +14,13 @@ const killers = [
         image: "Ink Demon Default.jpg"
       },
       {
-        label: "Very Rare  (Uncomplete Form)",
+        label: "Very Rare (Uncomplete Form)",
         description: "A uncomplete but still grinning form of the lord of the dark Puddles.",
         image: "Ink Demon Very Rare 2.png"
       },
 
       {
-        label: "Very Rare  (Royale Attire)",
+        label: "Very Rare (Royale Attire)",
         description: "a tux and tie for the Ink Demon to battle amoung his subjects.",
         image: "Ink Demon Very Rare.jpg"
       },
@@ -303,7 +303,7 @@ function renderKillers(filter = "all") {
           ` : ""}
           <div class="costume-section">
             <label>Costumes</label>
-            <div class="costume-buttons"></div>
+            <div class="costume-buttons${killer.name === "The Cartoon" ? " costume-buttons-vertical" : ""}"></div>
             <p class="costume-desc">${escapeHtml(firstCostume.description)}</p>
             <label class="image-upload">
               Upload costume image
