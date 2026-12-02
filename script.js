@@ -247,6 +247,33 @@ const killers = [
         },
       ]
   },
+  {
+    name: "The Wish",
+    franchise: "Obsession",
+    category: "movie",
+    powerName:"A Nice Date",
+    powerDescription:
+    "The Wish can use the one wish willows multiple times with the entitiy's power to find and strengthen herself to find her obsessions, while survivors can use the willows to hide and power their totems.",
+      costumes: [
+        {
+          label: "Default (The Wish)",
+          description: "She joined her love at a party leading to the real Nikki breaking through and trying to kill herself, but the alternate Nikki took back over.",
+          image: "The Wish Default.jpg"
+        },
+
+        {
+          label: "Date Night (Very Rare)",
+          description: "Everything was going well until a lie being revealed sent the wish into a spiral leaving more darkness to come for Bear and the real Nikki.",
+          image: "The Wish Very Rare.png"
+        },
+
+        {
+          label: "Copy Cat (Very Rare)",
+          description: "She had killer her friend Sarah and took her clothes to be her for Bear out of jealousy.",
+          image: "The Wish Very Rare 2.png"
+        },
+      ]
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
