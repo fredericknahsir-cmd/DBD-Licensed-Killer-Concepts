@@ -220,6 +220,33 @@ const killers = [
         }
       ]
   },
+  {
+    name: "The Product",
+    franchise: "The Boys",
+    category: "TV",
+    powerName:"Only man in the sky",
+    powerDescription:
+    "Homelander can fly across the map and use his heat vision to burn survivors and objects in his path and use his X-ray vision to expose survivors.",
+      costumes: [
+        {
+          label: "Default (Homelander)",
+          description: "A man who is the leader of the seven and the most powerful superhero in the world but with sadistic tendencies and dark past.",
+          image: "Homelander Default.jpg"
+        },
+
+        {
+          label: "Very Rare (Casual disguise)",
+          description: "A more casual look for the Homelander to blend in with the public and avoid suspicion and meet with a hero that may help his agenda.",
+          image: "Homelander Very Rare.jpg"
+        },
+
+        {
+          label: "Legendary (Stormfront)",
+          description: "A former nazi who was given superpowers and became a member of the seven but with a dark past and agenda.",
+          image: "Homelander Legendary.jpg"
+        }
+      ]
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
