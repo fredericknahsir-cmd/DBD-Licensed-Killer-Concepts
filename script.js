@@ -262,16 +262,60 @@ const killers = [
         },
 
         {
-          label: "Date Night (Very Rare)",
+          label: "Very Rare (Date Night)",
           description: "Everything was going well until a lie being revealed sent the wish into a spiral leaving more darkness to come for Bear and the real Nikki.",
           image: "The Wish Very Rare.png"
         },
 
         {
-          label: "Copy Cat (Very Rare)",
+          label: "Very Rare (Copy Cat)",
           description: "She had killer her friend Sarah and took her clothes to be her for Bear out of jealousy.",
           image: "The Wish Very Rare 2.png"
         },
+      ]
+  },
+  {
+    name: "The Hare",
+    franchise: "The Walten Files",
+    category: "Analog",
+    powerName:"Wonderland",
+    powerDescription:
+    "Bon can grab survivors with a vengence and stuff them into showtime preformers which gains him the ability to teleport to any showtime preformer in the map and gain a speed boost and a blood curling scream that allows him to leave his body to find them in the form of an Hare.",
+      costumes: [
+        {
+          label: "Default (Bon)",
+          description: "A rabbit animatronic that was created to entertain children but was soon possesed by a terrifying spirit.",
+          image: "The Hare Default.webp"
+        },
+
+        {
+          label: "Rare (Showstopper)",
+          description: "Designed by Rosmary Walton and built by Jack Walton and Felix Kranken he would entertain all.",
+          image: "The Hare Rare.webp"
+        },
+
+        {
+          label: "Very Rare (Relocate project)",
+          description: "When the resturant closed due to dissaperences they try to revive the brand only for more murder to occur by Bon.",
+          image: "The Hare Very Rare.webp"
+        },
+        {
+        label: "Very Rare (Pumpkin Rabbit)",
+        description: "A monsterous and sadiastic serial killer taking the lives of many on Hallows Eve.",
+        image: "The Hare Very Rare 2.webp"
+        },
+
+        {
+          label: "Legendary (My Name is Bon)",
+          description: "The spirit behind the murders of Bon's burgers and a manipulative monster wanting to bring others to wonderland.",
+          image: "The Hare Legendary.webp"
+        },
+
+        {
+          label: "Legendary (The Rabbit)",
+          description: "The Rabbit would happily help the Sheep but she must learn Beauty is pain.",
+          image: "The Hare Legendary 2.webp"
+        }
       ]
   }
 ];
