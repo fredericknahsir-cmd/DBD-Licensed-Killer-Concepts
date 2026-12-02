@@ -244,7 +244,7 @@ const killers = [
           label: "Legendary (Stormfront)",
           description: "A former nazi who was given superpowers and became a member of the seven but with a dark past and agenda.",
           image: "Homelander Legendary.jpg"
-        }
+        },
       ]
   }
 ];
@@ -263,7 +263,13 @@ function renderKillers(filter = "all") {
   grid.innerHTML = "";
 
   killers
-    .filter((killer) => filter === "all" || killer.category === filter)
+    .filter((killer) => {
+      const category = String(killer.category || "").toLowerCase();
+
+      if (filter === "all") return true;
+      if (filter === "movie") return category === "movie" || category === "tv";
+      return category === filter;
+    })
     .forEach((killer, killerIndex) => {
       const card = document.createElement("article");
       card.className = "killer-card";
