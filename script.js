@@ -476,7 +476,7 @@ const killers = [
   },
   {
     name: "The Absolute Solver",
-    description: "An eldrich AI taking the body of a Drone to using its reality warping intelligence manifesting.",
+    franchise: "Murder Drones",
     category: "TV",
     powerName: "Solver of Absolute Fabric",
     powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
@@ -489,14 +489,35 @@ const killers = [
 
       {
         label: "Worker Drone (Rebooted Bot)",
-        Description: "Before becoming a host Cyn was a damaged drone who was friends with another named N.",
+        description: "Before becoming a host Cyn was a damaged drone who was friends with another named N.",
         image: "Cyn Worker.webp"
       },
 
       {
-        label: "Uzi Solver Form",
+        label: "Legendary (Uzi Solver Form)",
         description: "The Solver to its form inside one of the worker Drones working to stop it.",
         image: "Cyn Legendary.webp"
+      },
+    ]
+  },
+  {
+    name: "The Prototype",
+    franchise: "Poppy Playtime",
+    creatorCredit: "Design by @avadrawsdigitally on instagram",
+    category: "game",
+    powerName: "Wrong Side out",
+    powerDescription: "Prototype can call upon the smiling critters to slow down survivors so he can attck, he can also grab the survivors and put them into poppy gel which acts as an hook state.",
+    costumes: [
+      {
+        label: "Default (Experiment 1006)",
+        description: "An incredible intelligent experiment and leader of the experimented toys made from a child once name Ollie.",
+        image: "The Prototype.png"
+      },
+
+      {
+        label: "Very Rare (First Attempt)",
+        description: "He went through many variations due to playtime co's ever increasing expectations each more brutal than the last.",
+        image: "The Prototype Very Rare.png"
       },
     ]
   }
