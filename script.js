@@ -340,7 +340,7 @@ const killers = [
 
       {
         label: "Legendary (Periwinkle)",
-        description: "Wanting to see her father again she she returned to her clown roots, then It took the form next.",
+        description: "Wanting to see her father again she returned to her clown roots, then It took the form next.",
         image: "The Deadlights Legendary.png"
       },
 
@@ -373,7 +373,7 @@ const killers = [
 
       {
         label: "Very Rare (Realm of Curse King)",
-        description: "Inside the soul of Yuji Itadori resides Sukunas realm where he resides until released.",
+        description: "Inside the soul of Yuji Itadori resides Sukuna's realm where he resides until released.",
         image: "Sukuna Very Rare 2.png"
       },
 
