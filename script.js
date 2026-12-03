@@ -520,6 +520,32 @@ const killers = [
         image: "The Prototype Very Rare.png"
       },
     ]
+  },
+  {
+    name: "The Pilgrim",
+    franchise: "Thanksgiving",
+    catagory: "movie",
+    powerName: "No Leftovers",
+    powerDescription: "John Carver can dash forward at survivors and impale them with a pitchfork that can be summoned with the entity's influence and then put them in an oven to act as their hooked state and effect cooked.",
+    costumes: [
+      {
+        label: "Default (Vengeful Pilgrim)",
+        description: "He lost his love and unborn child due to a black friday gone wrong.",
+        image: "John Carver Default.webp"
+      },
+
+      {
+        label: "Very Rare (Dammy the Clown)",
+        description: "He used this disguise to enter the festival to take those who wronged him.",
+        image: "Dammy Very Rare.webp"
+      },
+
+      {
+        label: "Very Rare (Officer Newlon)",
+        description: "He was a police officer before his rampage until the black friday massacre he then make any involved pay for his loss.",
+        image: "Eric Newlon Very Rare.webp"
+      },
+    ]
   }
 ];
 
