@@ -450,7 +450,7 @@ const killers = [
       },
 
       {
-        label: "Very Rare (Bon appetit Bitch)",
+        label: "Very Rare (Bon appetit)",
         description: "He went to her dreams and force fed her the chef special until choking to death.",
         image: "Freddy Krueger Very Rare.jpg"
       },
@@ -524,7 +524,7 @@ const killers = [
   {
     name: "The Pilgrim",
     franchise: "Thanksgiving",
-    catagory: "movie",
+    category: "movie",
     powerName: "No Leftovers",
     powerDescription: "John Carver can dash forward at survivors and impale them with a pitchfork that can be summoned with the entity's influence and then put them in an oven to act as their hooked state and effect cooked.",
     costumes: [
