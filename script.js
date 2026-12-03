@@ -430,7 +430,8 @@ const killers = [
 
       {
         label: "Very Rare (This Face?)",
-        description: "He assured Finney that he won't make him do anything he doesen't want to, and intended on keeping him there forever."
+        description: "He assured Finney that he won't make him do anything he doesen't want to, and intended on keeping him there forever.",
+        image: "The Grabber Very Rare 5.png"
       }
     ]
   }
