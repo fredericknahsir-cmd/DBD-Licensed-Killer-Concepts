@@ -315,9 +315,42 @@ const killers = [
           label: "Legendary (The Rabbit)",
           description: "The Rabbit would happily help the Sheep but she must learn Beauty is pain.",
           image: "The Hare Legendary 2.webp"
-        }
+        },
       ]
-  }
+  },
+  {
+    name: "The Deadlights",
+    franchise: "IT",
+    catagory: "Movie",
+    powerName: "Lively Crowd",
+    powerDescription: 
+    "Pennywise can use illusions of other killers in the realm to raise the fear of the survivors which means he can copy their abilities to a degree and use his deadlights to freeze survivors in place.",
+    costumes: [
+      {
+      label: "Default (Dancing Clown)",
+      description: "A evil and other worldly being who feeds on the youth of derry through fear to clench his hunger.",
+      image: "The Deadlights Default.png"
+      },
+
+      {
+        label: "Very Rare (Disturbed Slumber)",
+        description: "When in sleep It felt the barrier break and then made his move on the youth in the school event.",
+        image: "The Deadlights Very Rare.png"
+      },
+
+      {
+        label: "Legendary (Periwinkle)",
+        description: "Wanting to see her father again she she returned to her clown roots, then It took the form next.",
+        image: "The Deadlights Legendary.png"
+      },
+
+      {
+        label: "Legendary (Legacy clown)",
+        description: "He preyed on the Losers Club kids then continued to their adulthood thirty years later.",
+        image: "The Deadlights Legendary 2.png"
+      },
+    ]
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
