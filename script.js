@@ -269,7 +269,7 @@ const killers = [
 
         {
           label: "Very Rare (Copy Cat)",
-          description: "She had killer her friend Sarah and took her clothes to be her for Bear out of jealousy.",
+          description: "She had killed her friend Sarah and took her clothes to be her for Bear out of jealousy.",
           image: "The Wish Very Rare 2.png"
         },
       ]
