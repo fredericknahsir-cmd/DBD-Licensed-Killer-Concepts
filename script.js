@@ -491,7 +491,13 @@ const killers = [
         label: "Worker Drone (Rebooted Bot)",
         Description: "Before becoming a host Cyn was a damaged drone who was friends with another named N.",
         image: "Cyn Worker.webp"
-      }
+      },
+
+      {
+        label: "Uzi Solver Form",
+        description: "The Solver to its form inside one of the worker Drones working to stop it.",
+        image: "Cyn Legendary.webp"
+      },
     ]
   }
 ];
