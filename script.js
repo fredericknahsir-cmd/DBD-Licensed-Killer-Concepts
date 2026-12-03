@@ -432,6 +432,65 @@ const killers = [
         label: "Very Rare (This Face?)",
         description: "He assured Finney that he won't make him do anything he doesen't want to, and intended on keeping him there forever.",
         image: "The Grabber Very Rare 5.png"
+      },
+    ]
+  },
+  {
+    name: "The Nightmare",
+    franchise: "Nightmare on Elm Street",
+    category: "Movie",
+    powerName: "Dream Snare",
+    powerDescription:
+    "Freddy can use a snare directed at survivors to put them in the dream realm and the use fake pallets to also pull them in or damage them, survivors can wake themselfs up by going around the map and burns, splash water, and wake each other up to escape.",
+    costumes: [
+      {
+        label: "Default (Dream Demon)",
+        description: "When set ablaze by the parents of the children he killed he was reborn as a Nightmare to torment the children of Elm street for vengence against their parents.",
+        image: "Freddy Krueger Default.jpg"
+      },
+
+      {
+        label: "Very Rare (Bon appetit Bitch)",
+        description: "He went to her dreams and force fed her the chef special until choking to death.",
+        image: "Freddy Krueger Very Rare.jpg"
+      },
+
+      {
+        label: "Very Rare (Where's the Bourbon)",
+        description: "He entered kristen's dream and showed her the head of her mother blaming her for scaring away men.",
+        image: "Freddy Krueger Very Rare 2.jpg"
+      },
+
+      {
+        label: "Very Rare (Docter Krueger)",
+        description: "Under anesthesia he saw Freddy ready to take him like so many before him.",
+        image: "Freddy Krueger Very Rare 3.jpg"
+      },
+
+      {
+        label: "Legendary (Taken Form)",
+        description: "A Evil being of imaginable power wearing the face of Freddy Krueger to terrorize the real world.",
+        image: "Freddy Krueger Legendary.png"
+      },
+    ]
+  },
+  {
+    name: "The Absolute Solver",
+    description: "An eldrich AI taking the body of a Drone to using its reality warping intelligence manifesting.",
+    category: "TV",
+    powerName: "Solver of Absolute Fabric",
+    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
+    costumes: [
+      {
+        label: "Default (Absolute Host)",
+        description: "Using the body of a worker drone named Cyn after being disposed of improperly.",
+        image: "Cyn.jpg"
+      },
+
+      {
+        label: "Worker Drone (Rebooted Bot)",
+        Description: "Before becoming a host Cyn was a damaged drone who was friends with another named N.",
+        image: "Cyn Worker.webp"
       }
     ]
   }
