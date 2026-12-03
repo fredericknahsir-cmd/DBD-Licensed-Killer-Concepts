@@ -418,7 +418,7 @@ const killers = [
 
       {
         label: "Very Rare (Naughty Boy)",
-        description: "He would wait and see if the boys would try and escape if so they receive a beting of a lifetime.",
+        description: "He would wait and see if the boys would try and escape if so they receive a beating of a lifetime.",
         image: "The Grabber Very Rare 3.png"
       },
 
