@@ -277,7 +277,7 @@ const killers = [
   {
     name: "The Hare",
     franchise: "The Walten Files",
-    category: "Analog",
+    category: "internet",
     powerName:"Wonderland",
     powerDescription:
     "Bon can grab survivors with a vengence and stuff them into showtime preformers which gains him the ability to teleport to any showtime preformer in the map and gain a speed boost and a blood curling scream that allows him to leave his body to find them in the form of an Hare.",
@@ -321,7 +321,7 @@ const killers = [
   {
     name: "The Deadlights",
     franchise: "IT",
-    catagory: "Movie",
+    category: "movie",
     powerName: "Lively Crowd",
     powerDescription: 
     "Pennywise can use illusions of other killers in the realm to raise the fear of the survivors which means he can copy their abilities to a degree and use his deadlights to freeze survivors in place.",
@@ -348,6 +348,45 @@ const killers = [
         label: "Legendary (Legacy clown)",
         description: "He preyed on the Losers Club kids then continued to their adulthood thirty years later.",
         image: "The Deadlights Legendary 2.png"
+      },
+    ]
+  },
+  {
+    name: "The Curse",
+    franchise: "Jujustu Kaisen",
+    catagory: "TV",
+    powerName: "Domain Expansion",
+    powerDescription:
+    "Sukuna with his Jujustu can cut down survivors with his world cutting, shoot flame arrows and inflict survivors with burn which powers up his energy reserves leading to him using his Malevolent Shrine to pull all survivors in his domain of darkness and floods of slashes over 200 meters.",
+    costumes: [
+      {
+        label: "Default (Taken Body)",
+        description: "He took the body of Yuji Itadori after the young man ate his severed finger unleashing him.",
+        image: "Sukuna Default.png"
+      },
+
+      {
+        label: "Very Rare (Hidden deal)",
+        description: "He made a deal with Yuji to take control whenever after ripping his heart out",
+        image: "Sukuna Very Rare.png"
+      },
+
+      {
+        label: "Very Rare (Realm of Curse King)",
+        description: "Inside the soul of Yuji Itadori resides Sukunas realm where he resides until released.",
+        image: "Sukuna Very Rare 2.png"
+      },
+
+      {
+        label: "Legendary (Megumi Fushiguro)",
+        description: "After careful planning and long wait he took the boy of fellow Jujustu High student Fushiguro.",
+        image: "Sukuna Legendary.png"
+      },
+
+      {
+        label: "Viceral (King of Curses)",
+        description: "He had finally returned to his full power and regained his form.",
+        image: "Sukuna Viceral.png"
       },
     ]
   },
