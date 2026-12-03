@@ -354,7 +354,7 @@ const killers = [
   {
     name: "The Curse",
     franchise: "Jujustu Kaisen",
-    catagory: "TV",
+    category: "TV",
     powerName: "Domain Expansion",
     powerDescription:
     "Sukuna with his Jujustu can cut down survivors with his world cutting, shoot flame arrows and inflict survivors with burn which powers up his energy reserves leading to him using his Malevolent Shrine to pull all survivors in his domain of darkness and floods of slashes over 200 meters.",
@@ -379,7 +379,7 @@ const killers = [
 
       {
         label: "Legendary (Megumi Fushiguro)",
-        description: "After careful planning and long wait he took the boy of fellow Jujustu High student Fushiguro.",
+        description: "After careful planning and long wait he took the body of fellow Jujustu High student Fushiguro.",
         image: "Sukuna Legendary.png"
       },
 
