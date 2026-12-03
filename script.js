@@ -390,6 +390,50 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Grabber",
+    franchise: "The Black Phone",
+    category: "Movie",
+    powerName: "The Tables have Turned",
+    powerDescription: 
+    "Bob can ice skate around the map to slash at survivors or grab them with his belt to drag them along the ground and bash them against the wall.",
+    costumes: [
+      {
+        label: "Default (Hell is ice)",
+        description: "He returned after his death by his last victim Finn but returned far worse than ever.",
+        image: "The Grabber Default.png"
+      },
+
+      {
+        label: "Very Rare (Today's the Day)",
+        description: "His brother had found the room with Finn but was killed when an axe hit his head by Bob to hide this secret.",
+        image: "The Grabber Very Rare 1.png"
+      },
+
+      {
+        label: "Very Rare (magic trick)",
+        description: "He would lure his victims in with black ballons and take them with knockout gas.",
+        image: "The Grabber Very Rare 2.png"
+      },
+
+      {
+        label: "Very Rare (Naughty Boy)",
+        description: "He would wait and see if the boys would try and escape if so they receive a beting of a lifetime.",
+        image: "The Grabber Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Evening meal)",
+        description: "He would always make sure his victims were fed and asure his safety for the time.",
+        image: "The Grabber Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (This Face?)",
+        description: "He assured Finney that he won't make him do anything he doesen't want to, and intended on keeping him there forever."
+      }
+    ]
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
