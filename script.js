@@ -508,7 +508,7 @@ const killers = [
       {
         label: "Legendary (Solver Uzi)",
         description: "When investigating a cabin she began a strange mutation giving her wings and a appetite of her fellow drones.",
-        image: "Cyn Legendary 3.png"
+        image: "Cyn 3 Legendary.png"
       },
     ]
   },
