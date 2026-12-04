@@ -546,6 +546,20 @@ const killers = [
         image: "Eric Newlon Very Rare.webp"
       },
     ]
+  },
+  {
+    name: "The Cupid",
+    franchise: "Heart Eyes",
+    category: "movie",
+    powerName: "Lovers Quarel",
+    powerDescription: "With a variety of weapons HEK can shoot crossbow arrows, detect the survivors and use combat knife to attack.",
+    costumes: [
+      {
+        label: "Default (Valentines Day Killer)",
+        description: "This couple would go out to kill every Valentines for their own sick affection.",
+        image: "Heart Eyes Killer.png"
+      },
+    ]
   }
 ];
 
