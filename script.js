@@ -498,6 +498,18 @@ const killers = [
         description: "The Solver to its form inside one of the worker Drones working to stop it.",
         image: "Cyn Legendary.webp"
       },
+
+      {
+        label: "Legendary (Doll)",
+        description: "She wanted revenge against one of the murder Drones then discovering Uzi had the same dangerous program as her.",
+        image: "Cyn Legendary 2.png"
+      },
+
+      {
+        label: "Legendary (Solver Uzi)",
+        description: "When investigating a cabin she began a strange mutation giving her wings and a appetite of her fellow drones.",
+        image: "Cyn Legendary 3.png"
+      },
     ]
   },
   {
@@ -560,7 +572,7 @@ const killers = [
         image: "Heart Eyes Killer.png"
       },
     ]
-  }
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
