@@ -597,6 +597,18 @@ const killers = [
         description: "He was taken to be apart of a new attraction based on the murders he commited",
         image: "The Animatronic Legendary 3.jpg"
       },
+
+      {
+        label: "Very Rare (Flaming Evil)",
+        description: "He was set ablaze in hopes of stopping the evil that corrupted Freddy's for decades.",
+        image: "The Animatronic Very Rare 4.webp"
+      },
+
+      {
+        label: "Very Rare (God of the Sun)",
+        description: "He took the form a the sun god knowing who he was he accepted the title to reign over his victims",
+        image: "The Animatronic Very Rare 3.webp"
+      },
     ]
   },
 ];
