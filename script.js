@@ -485,7 +485,7 @@ const killers = [
     franchise: "Murder Drones",
     category: "TV",
     powerName: "Solver of Absolute Fabric",
-    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
+    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blast small little supernovas, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
     costumes: [
       {
         label: "Default (Absolute Host)",
@@ -577,6 +577,18 @@ const killers = [
         description: "This couple would go out to kill every Valentines for their own sick affection.",
         image: "Heart Eyes Killer.png"
       },
+
+      {
+        label: "Very Rare (Detective Shaw)",
+        description: "She posed as a detective when in reality was a lustful serial killer",
+        image: "The Cupid Very Rare 2.webp"
+      },
+
+      {
+        label: "Very Rare (David)",
+        description: "He is one of two H.E.K. murderers seeking thrill seeking lust for murder.",
+        image: "The Cupid Very Rare.webp"
+      },
     ]
   },
   {
@@ -611,6 +623,9 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Telepath"
+  }
 ];
 
 const grid = document.querySelector("#killer-grid");
