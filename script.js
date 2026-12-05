@@ -472,6 +472,12 @@ const killers = [
         description: "A Evil being of imaginable power wearing the face of Freddy Krueger to terrorize the real world.",
         image: "Freddy Krueger Legendary.png"
       },
+
+      {
+        label: "Legendary (Super Freddy)",
+        description: "He entered the teens dreams of comics where to the form of one to kill the boy by slicing like paper.",
+        image: "Freddy Krueger Legendary.webp"
+      },
     ]
   },
   {
