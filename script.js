@@ -721,6 +721,12 @@ const killers = [
         description:"After years of peace and family she finally returned back to Woodsboro to help a new set of victims like her.",
         image: "Sidney Prescott Default.webp"
       },
+
+      {
+        label: "Very Rare (Unwilling Vctim)",
+        description: "After her mother's death she then experiance a terror that would haunt to this day.",
+        image: "Sidney Prescott Very Rare 5.png"
+      },
     ]
   }
 
