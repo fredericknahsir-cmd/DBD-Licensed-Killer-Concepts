@@ -660,6 +660,50 @@ const killers = [
         image: "Carrie Very Rare 4.png"
       },
     ]
+  },
+  {
+    name: "The Wraith",
+    franchise: "Mortal Kombat",
+    category: "game",
+    powerName: "Death is the coldest ice",
+    powerDescription: "Bi-Han is able to teleport behind survivors getting the jump on them while also enlisting his shadow clone to tackle, attack, break pallets, and tell the location of survivors while inflicting them with darkness to hinder and blind them.",
+    costumes: [
+      {
+        label: "Default (Wraith's Return)",
+        description: "Promised to have everything in the new era by Kronika Noob worked toward ensuring that he gets what was promised, even if he must kill his own brother.",
+        image: "Noob Saibot Default.webp"
+      },
+
+      {
+        label: "Very Rare (Noob-Smoke)",
+        description: "When looking through the old castle of Shao Kahn he found his former ally Smoke and reprograms him to serve him",
+        image: "Noob Saibot Very Rare.png"
+      },
+
+      {
+        label: "Very Rare (Ultimate Ninja)",
+        description: "He fight along side the forces of darkness but only for Shinnok's Agenda not Shao Kahn's",
+        image: "Noob Saibot Very Rare 2.png"
+      },
+
+      {
+        label: "Very Rare (Quan Chi's Perfection)",
+        description: "Helping his new master he ensured that the soulnado would be stable until reunited with his brother and reknowst him",
+        image: "Noob Saibot Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Birthed Revenant)",
+        description: "After his death by rival clan member Scorpion Quan Chi resurrected Bi-Han to serve the Netherrealm",
+        image: "Noob Saibot Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (Dark Ninja)",
+        description: "He watched from the shadows of the tournament for the service of Quan Chi and Shinnok",
+        image: "Noob Saibot Very Rare 5.png"
+      }
+    ]
   }
 
 ];
