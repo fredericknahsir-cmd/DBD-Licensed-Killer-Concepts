@@ -644,7 +644,7 @@ const killers = [
 
       {
         label: "Very Rare (Powers unkept)",
-        description: "When confronted by her bully she made her nose and told her to plug it up",
+        description: "When confronted by her bully she made her nose bleed, not helping like she did her and told her to plug it up",
         image: "Carrie Very Rare 2.png"
       },
 
