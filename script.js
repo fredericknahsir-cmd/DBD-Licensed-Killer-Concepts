@@ -578,7 +578,7 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     category: "game",
     powerName: "Fazbear Fright",
-    PowerDescription:
+    PowerDescription: "The Animatronic uses his suit to lure survivors and strike from the shadows.",
     costumes: [
       {
         label: "Legendary (Yellow Rabbit Unknown)",
@@ -586,7 +586,7 @@ const killers = [
         image: "The Animatronic Legendary 3.jpg"
       },
     ]
-  }
+  },
 ];
 
 const grid = document.querySelector("#killer-grid");
