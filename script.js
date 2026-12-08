@@ -711,6 +711,18 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Sidney Prescott",
+    franchise: "Scream",
+    category: "movie",
+    costumes: [
+      {
+        label: "Default (Experianced Victim)",
+        description:"After years of peace and family she finally returned back to Woodsboro to help a new set of victims like her.",
+        image: "Sidney Prescott Default.webp"
+      },
+    ]
+  }
 
 ];
 
