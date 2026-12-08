@@ -596,7 +596,7 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     category: "game",
     powerName: "Fazbear Fright",
-    PowerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
+    powerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
     costumes: [
       {
         label: "Legendary (Yellow Rabbit Unwithered)",
