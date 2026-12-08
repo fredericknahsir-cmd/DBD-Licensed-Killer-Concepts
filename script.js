@@ -596,11 +596,7 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     category: "game",
     powerName: "Fazbear Fright",
-<<<<<<< HEAD
-    PowerDescription: "The Animatronic uses his suit to lure survivors and strike from the shadows.",
-=======
     PowerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
->>>>>>> ba412f84cd773a77260b65629b6b68cb11a045f9
     costumes: [
       {
         label: "Legendary (Yellow Rabbit Unwithered)",
@@ -627,12 +623,45 @@ const killers = [
       },
     ]
   },
-<<<<<<< HEAD
-=======
   {
-    name: "The Telepath"
+    name: "The Telepath",
+    franchise: "Carrie",
+    category: "tv",
+    powerName: "Outcast",
+    powerDescription: "carrie is able to use her telepethy to levitate objects, crush them and hurl them at survivors, while olaso being able to both slow them down to get a hit on them and levitate around the map",
+    costumes: [
+      {
+        label: "Default (Prom Queen)",
+        description: "She chosen for prom queen little did she know there was a cruel prank that was the last straw to be rid of humanity",
+        image: "Carrie Default.png"
+      },
+
+      {
+        label: "Very Rare (Formal school wear)",
+        description: "Her first day of public school overwhelmed her to the point of discovering her power",
+        image: "Carrie Very Rare 1.png"
+      },
+
+      {
+        label: "Very Rare (Powers unkept)",
+        description: "When confronted by her bully she made her nose and told her to plug it up",
+        image: "Carrie Very Rare 2.png"
+      },
+
+      {
+        label: "Very Rare (New school wear)",
+        description: "She had gotten better hold of her powers and even got a date to prom everything was great till prom",
+        image: "Carrie Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Yellow formal wear)",
+        description: "She had complete control and even made her religous fanatic mother feel the pain and misery she felt for years",
+        image: "Carrie Very Rare 4.png"
+      },
+    ]
   }
->>>>>>> ba412f84cd773a77260b65629b6b68cb11a045f9
+
 ];
 
 const grid = document.querySelector("#killer-grid");
