@@ -258,7 +258,7 @@ const killers = [
         {
           label: "Default (The Wish)",
           description: "She joined her love at a party leading to the real Nikki breaking through and trying to kill herself, but the alternate Nikki took back over.",
-          image: "The Wish Default.jpg"
+          image: "The Wish Default.png"
         },
 
         {
@@ -411,7 +411,7 @@ const killers = [
       },
 
       {
-        label: "Very Rare (magic trick)",
+        label: "Very Rare (Magic Trick)",
         description: "He would lure his victims in with black ballons and take them with knockout gas.",
         image: "The Grabber Very Rare 2.png"
       },
@@ -437,7 +437,7 @@ const killers = [
   },
   {
     name: "The Nightmare",
-    franchise: "Nightmare on Elm Street",
+    franchise: "A Nightmare on Elm Street",
     category: "Movie",
     powerName: "Dream Snare",
     powerDescription:
@@ -462,7 +462,7 @@ const killers = [
       },
 
       {
-        label: "Very Rare (Docter Krueger)",
+        label: "Very Rare (Doctor Krueger)",
         description: "Under anesthesia he saw Freddy ready to take him like so many before him.",
         image: "Freddy Krueger Very Rare 3.jpg"
       },
@@ -475,7 +475,7 @@ const killers = [
 
       {
         label: "Legendary (Super Freddy)",
-        description: "He entered the teens dreams of comics where to the form of one to kill the boy by slicing like paper.",
+        description: "He entered the teen's dreams of comics where he took the form of one to kill the boy by slicing like paper.",
         image: "Freddy Krueger Legendary.webp"
       },
     ]
@@ -485,7 +485,7 @@ const killers = [
     franchise: "Murder Drones",
     category: "TV",
     powerName: "Solver of Absolute Fabric",
-    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blast small little supernovas, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
+    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blast small little supernovas, Using multiple hands to block paths and teleporting anywhere on the map through other Drones on the map she can see through.",
     costumes: [
       {
         label: "Default (Absolute Host)",
@@ -500,12 +500,6 @@ const killers = [
       },
 
       {
-        label: "Legendary (Uzi Solver Form)",
-        description: "The Solver to its form inside one of the worker Drones working to stop it.",
-        image: "Cyn Legendary.webp"
-      },
-
-      {
         label: "Legendary (Doll)",
         description: "She wanted revenge against one of the murder Drones then discovering Uzi had the same dangerous program as her.",
         image: "Cyn Legendary 2.png"
@@ -514,7 +508,7 @@ const killers = [
       {
         label: "Legendary (Solver Uzi)",
         description: "When investigating a cabin she began a strange mutation giving her wings and a appetite of her fellow drones.",
-        image: "Cyn 3 Legendary.png"
+        image: "Cyn 3 Legendary.webp"
       },
     ]
   },
@@ -533,7 +527,7 @@ const killers = [
       },
 
       {
-        label: "Very Rare (First Attempt)",
+        label: "Legendary (First Attempt)",
         description: "He went through many variations due to playtime co's ever increasing expectations each more brutal than the last.",
         image: "The Prototype Very Rare.png"
       },
