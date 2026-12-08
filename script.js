@@ -632,7 +632,7 @@ const killers = [
     costumes: [
       {
         label: "Default (Prom Queen)",
-        description: "She chosen for prom queen little did she know there was a cruel prank that was the last straw to be rid of humanity",
+        description: "She was chosen for prom queen little did she know there was a cruel prank that was the last straw to be rid of humanity",
         image: "Carrie Default.png"
       },
 
@@ -694,7 +694,7 @@ const killers = [
 
       {
         label: "Very Rare (Birthed Revenant)",
-        description: "After his death by rival clan member Scorpion Quan Chi resurrected Bi-Han to serve the Netherrealm",
+        description: "After his death by rival clan member Scorpion, Quan Chi resurrected Bi-Han to serve the Netherrealm",
         image: "Noob Saibot Very Rare 4.png"
       },
 
@@ -702,9 +702,21 @@ const killers = [
         label: "Very Rare (Dark Ninja)",
         description: "He watched from the shadows of the tournament for the service of Quan Chi and Shinnok",
         image: "Noob Saibot Very Rare 5.png"
-      }
+      },
+
+      {
+        label: "Very Rare (New Era)",
+        description: "He had broken the trust of his brothers and thrusted towards the ChaosRealm to confront Titan Havik.",
+        image: "Noob Saibot Very Rare 6.webp"
+      },
+
+      {
+        label: "Very Rare (Malevolent Lin Quei)",
+        description: "He ran from the depths of the Netherrealm to try and stop the two Shaolin Monks from completing their quest",
+        image: "Noob Saibot Very Rare 7.webp"
+      },
     ]
-  }
+  },
 
 ];
 
