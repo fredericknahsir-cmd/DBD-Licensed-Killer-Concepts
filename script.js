@@ -723,9 +723,21 @@ const killers = [
       },
 
       {
-        label: "Very Rare (Unwilling Vctim)",
+        label: "Very Rare (Unwilling Victim)",
         description: "After her mother's death she then experiance a terror that would haunt to this day.",
         image: "Sidney Prescott Very Rare 5.png"
+      },
+
+      {
+        label: "Very Rare (College wear)",
+        description: "She went face to face with another terror the mother of Billy Loomis out for revenge.",
+        image: "Sidney Prescott Very Rare 1.png"
+      },
+
+      {
+        label: "Very Rare (Sisterly Love)",
+        description: "The new Ghostface turned out to be her own flesh and blood wanting revenge for taking their mother from him.",
+        image: "Sidney Prescott Very Rare 2.png"
       },
     ]
   }
