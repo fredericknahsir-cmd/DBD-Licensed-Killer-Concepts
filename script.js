@@ -472,6 +472,12 @@ const killers = [
         description: "A Evil being of imaginable power wearing the face of Freddy Krueger to terrorize the real world.",
         image: "Freddy Krueger Legendary.png"
       },
+
+      {
+        label: "Legendary (Super Freddy)",
+        description: "He entered the teens dreams of comics where to the form of one to kill the boy by slicing like paper.",
+        image: "Freddy Krueger Legendary.webp"
+      },
     ]
   },
   {
@@ -479,7 +485,7 @@ const killers = [
     franchise: "Murder Drones",
     category: "TV",
     powerName: "Solver of Absolute Fabric",
-    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
+    powerDescription: "Cyn can use her telekinesis to throw objects at survivors, blast small little supernovas, blades made by its duplication and teleporting anywhere on the map through other Drones on the map she can see through.",
     costumes: [
       {
         label: "Default (Absolute Host)",
@@ -571,6 +577,18 @@ const killers = [
         description: "This couple would go out to kill every Valentines for their own sick affection.",
         image: "Heart Eyes Killer.png"
       },
+
+      {
+        label: "Very Rare (Detective Shaw)",
+        description: "She posed as a detective when in reality was a lustful serial killer",
+        image: "The Cupid Very Rare 2.webp"
+      },
+
+      {
+        label: "Very Rare (David)",
+        description: "He is one of two H.E.K. murderers seeking thrill seeking lust for murder.",
+        image: "The Cupid Very Rare.webp"
+      },
     ]
   },
   {
@@ -578,15 +596,43 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     category: "game",
     powerName: "Fazbear Fright",
+<<<<<<< HEAD
     PowerDescription: "The Animatronic uses his suit to lure survivors and strike from the shadows.",
+=======
+    PowerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
+>>>>>>> ba412f84cd773a77260b65629b6b68cb11a045f9
     costumes: [
       {
-        label: "Legendary (Yellow Rabbit Unknown)",
+        label: "Legendary (Yellow Rabbit Unwithered)",
         description: "He used his beloved suit to lure away the children away and commit his murders to create new life.",
+        image: "The Animatronic Legendary 4.jpg"
+      },
+
+      {
+        label: "Legendary (Monster Unleashed)",
+        description: "He was taken to be apart of a new attraction based on the murders he commited",
         image: "The Animatronic Legendary 3.jpg"
+      },
+
+      {
+        label: "Very Rare (Flaming Evil)",
+        description: "He was set ablaze in hopes of stopping the evil that corrupted Freddy's for decades.",
+        image: "The Animatronic Very Rare 4.webp"
+      },
+
+      {
+        label: "Very Rare (God of the Sun)",
+        description: "He took the form a the sun god knowing who he was he accepted the title to reign over his victims",
+        image: "The Animatronic Very Rare 3.webp"
       },
     ]
   },
+<<<<<<< HEAD
+=======
+  {
+    name: "The Telepath"
+  }
+>>>>>>> ba412f84cd773a77260b65629b6b68cb11a045f9
 ];
 
 const grid = document.querySelector("#killer-grid");
