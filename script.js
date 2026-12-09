@@ -656,7 +656,7 @@ const killers = [
     ]
   },
   {
-    name: "The Wraith",
+    name: "The Revenant",
     franchise: "Mortal Kombat",
     category: "game",
     powerName: "Death is the coldest ice",
@@ -742,8 +742,15 @@ const killers = [
 
       {
         label: "Very Rare (Returning Final Girl)",
-        description: "She had returned to Woodsboro after years away and managed "
-      }
+        description: "She had returned to Woodsboro after years away and managed to be roped back into a new set of murders remininicing of the experiance that started all of this.",
+        image: "Sidney Prescott Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Peace disrupted)",
+        description: "Gail had called on her Sidney to return to help a new set of survivors to stop the new generation of murderers.",
+        image: "Sidney Prescott Very Rare 4.png"
+      },
     ]
   }
 
