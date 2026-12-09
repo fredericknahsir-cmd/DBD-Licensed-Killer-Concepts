@@ -739,6 +739,11 @@ const killers = [
         description: "The new Ghostface turned out to be her own flesh and blood wanting revenge for taking their mother from him.",
         image: "Sidney Prescott Very Rare 2.png"
       },
+
+      {
+        label: "Very Rare (Returning Final Girl)",
+        description: "She had returned to Woodsboro after years away and managed "
+      }
     ]
   }
 
