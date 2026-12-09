@@ -761,7 +761,7 @@ const killers = [
     powerDescription: "Martin can use his ritualist runes to trap survivors and grab them and toss them against the wall inflicting them with rune that slowly damages them",
     costumes: [
       {
-        label: "Deafault (Cruel Creator)",
+        label: "Default (Cruel Creator)",
         description: "He turned his own family into horrifying toys which ended in Martin's brother in killing like he did to them.",
         image: "The Jester Default.webp"
       },
@@ -770,6 +770,66 @@ const killers = [
         label: "Legendary (The Toymaker)",
         description: "A representation of Martin Walls with the same cruel personality and fragile ego, even willingness to use innocent people and animals.",
         image: "The Jester Legendary.webp"
+      },
+    ]
+  },
+  {
+    name: "Wednesday",
+    franchise: "The Addams Family",
+    category: "tv",
+    costumes:[
+      {
+        label: "Default (Dark Collard Dress)",
+        description: "Her usual everyday attire for making others suffer for satisfaction.",
+        image: "Wednesday Default.webp"
+      },
+
+      {
+        label: "Very Rare (Nevermore Academy)",
+        description: "A school for supernatural outcasts and their teachings on how to control them but with a more gothic and dark approach with Wednesday.",
+        image: "Wednesday Very Rare 1.png"
+      },
+
+      {
+        label: "Very Rare (Rave'N Dance Gown)",
+        description: "Going to the dance was an oppurtunity to learn more about Nevermore and perhaps have fun which is doubtful",
+        image: "Wednesday Very Rare 2.png"
+      },
+
+      {
+        label: "Very Rare (Knitwear)",
+        description: "For a casual outfit to discover the mysteries of Jericho",
+        image: "wednesday Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Detective Gear)",
+        description: "Outwear gear for action, competition and athletic activitys at or near the school.",
+        image: "Wednesday Very Rare 8.png"
+      },
+
+      {
+        label: "Very Rare (Family Therapist)",
+        description: "When together with family to discuss their strange yet quirky lifestyle",
+        image: "Wednesday Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (Striped Knitwear)",
+        description: "Another casual wear worn at a carnival in the town of Jericho",
+        image: "Wednesday Very Rare 5.png"
+      },
+
+      {
+        label: "Very Rare (Poe Cup Black Cat)",
+        description: "A bodysuit for the annual canoe race with cat ears and drawn on whiskers",
+        image: "Wednesday Very Rare 6.png"
+      },
+
+      {
+        label: "Very Rare (Town Founding Pilgrim)",
+        description: "For a day at Jericho to celebrate the towns dark yet monumental founding.",
+        image: "Wednesday Very Rare 7.png"
       },
     ]
   },
