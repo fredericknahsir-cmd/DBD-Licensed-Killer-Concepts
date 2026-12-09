@@ -507,7 +507,7 @@ const killers = [
 
       {
         label: "Legendary (Solver Uzi)",
-        description: "When investigating a cabin she began a strange mutation giving her wings and a appetite of her fellow drones.",
+        description: "She had trick N into killing the wrong one then The Solver revealed herself to him and attacked with the one he most cares about.",
         image: "Cyn 3 Legendary.webp"
       },
     ]
@@ -622,7 +622,7 @@ const killers = [
     franchise: "Carrie",
     category: "tv",
     powerName: "Outcast",
-    powerDescription: "carrie is able to use her telepethy to levitate objects, crush them and hurl them at survivors, while olaso being able to both slow them down to get a hit on them and levitate around the map",
+    powerDescription: "carrie is able to use her telepethy to levitate objects, crush them and hurl them at survivors, while also being able to both slow them down to get a hit on them and levitate around the map",
     costumes: [
       {
         label: "Default (Prom Queen)",
@@ -752,7 +752,27 @@ const killers = [
         image: "Sidney Prescott Very Rare 4.png"
       },
     ]
-  }
+  },
+  {
+    name: "The Jester",
+    franchise: "Harmony And Horror",
+    category: "internet",
+    powerName: "Toymaker's Ritual",
+    powerDescription: "Martin can use his ritualist runes to trap survivors and grab them and toss them against the wall inflicting them with rune that slowly damages them",
+    costumes: [
+      {
+        label: "Deafault (Cruel Creator)",
+        description: "He turned his own family into horrifying toys which ended in Martin's brother in killing like he did to them.",
+        image: "The Jester Default.webp"
+      },
+
+      {
+        label: "Legendary (The Toymaker)",
+        description: "A representation of Martin Walls with the same cruel personality and fragile ego, even willingness to use innocent people and animals.",
+        image: "The Jester Legendary.webp"
+      },
+    ]
+  },
 
 ];
 
