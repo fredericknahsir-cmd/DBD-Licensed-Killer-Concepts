@@ -890,7 +890,7 @@ const killers = [
     costumes: [
       {
         label: "Default (M1)",
-        description: "Being smashed by hsi creator cause him to gain a animalistic personality and cruel imposter like actions.",
+        description: "Being smashed by his creator cause him to gain a animalistic personality and cruel imposter like actions.",
         image: "Mimic Default.webp"
       },
 
