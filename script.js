@@ -937,6 +937,26 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Mold",
+    franchise: "Resident Evil",
+    category: "game",
+    powerName: "Welcome to the Family",
+    powerDescription: "With the mutations of the mold from Evaline, Jack can use it to infect the survivors building up his strength and speed with breakables and goe into a mad dash with his makeshift chainsaw where it instantly downs anyone.",
+    costumes: [
+      {
+        label: "Default (Mutated Farmer)",
+        description: "Once a normal family man now a violent and dangerous mutate ready for anyone to join his family.",
+        image: "Jack Baker Default.webp"
+      },
+
+      {
+        label: "Very Rare (Mold Man)",
+        description: "With the molds abilities Jack can survive anything no matter what despite how different he may look.",
+        image: "Jack Baker Very Rare.webp"
+      },
+    ]
+  }
 
 ];
 
