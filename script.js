@@ -834,7 +834,7 @@ const killers = [
     ]
   },
   {
-    name: "Sam and Dean",
+    name: "Sam and Dean Winchester",
     franchise: "Supernatural",
     category: "tv",
     costumes:[
@@ -908,6 +908,9 @@ function renderKillers(filter = "all") {
     .forEach((killer, killerIndex) => {
       const card = document.createElement("article");
       card.className = "killer-card";
+      if (killer.name === "Sam and Dean Winchester") {
+        card.classList.add("sam-dean-card");
+      }
 
       const firstCostume = killer.costumes[0];
       const savedImage = savedImages[`${killerIndex}-0`];
