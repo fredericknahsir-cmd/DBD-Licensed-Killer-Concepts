@@ -880,7 +880,7 @@ const killers = [
         image: "Winchester Brothers Very Rare.jpg"
       }
     ]
-  }
+  },
 
 ];
 
