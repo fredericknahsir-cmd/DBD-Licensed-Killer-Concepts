@@ -833,6 +833,54 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Sam and Dean",
+    franchise: "Supernatural",
+    category: "tv",
+    costumes:[
+      {
+        label: "Default (Rugged Workwear)",
+        description: "Blue-collar American workwear built for practicality, heavy layering, and blending into small towns.",
+        image: "Winchester Brothers Default.png"
+      },
+
+      {
+        label: "Very Rare (Experiance workwear)",
+        description: "Years of working with spirits, and ghost, and creatures made these two very experiance in the supernatural.",
+        image: "Winchester Brothers Very Rare 2.jpg"
+      },
+
+      {
+        label: "Very Rare (FBI Disguise)",
+        description: "Needing to blend in to see government level scenes for stopping spirits they wear fake suits with badges to match.",
+        image: "Winchester Brothers Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Workman)",
+        description: "Using these boiler suits they checked on the tapes for their investigation.",
+        image: "Winchester Brothers Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (Prison Jumpsuit)",
+        description: "Going to undercover to learn more about a mysterious haunting in the detention center.",
+        image: "Winchester Brothers Very Rare 5.png"
+      },
+
+      {
+        label: "Very Rare (Wild West Dream)",
+        description: "Going back in time to the 1800 hundreds letting Dean live his cowboy dream.",
+        image: "Winchester Brothers Very Rare 6.png"
+      },
+
+      {
+        label: "Very Rare (Fake Priest)",
+        description: "Going to interview a family they posed as members of the church to find out more.",
+        image: "Winchester Brothers Very Rare.jpg"
+      }
+    ]
+  }
 
 ];
 
