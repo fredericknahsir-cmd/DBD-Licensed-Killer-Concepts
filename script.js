@@ -264,13 +264,13 @@ const killers = [
         {
           label: "Very Rare (Date Night)",
           description: "Everything was going well until a lie being revealed sent the wish into a spiral leaving more darkness to come for Bear and the real Nikki.",
-          image: "The Wish Very Rare.png"
+          image: "The Wish Very Rare 2.png"
         },
 
         {
           label: "Very Rare (Copy Cat)",
           description: "She had killed her friend Sarah and took her clothes to be her for Bear out of jealousy.",
-          image: "The Wish Very Rare 2.png"
+          image: "The Wish Very Rare.png"
         },
       ]
   },
@@ -682,7 +682,7 @@ const killers = [
 
       {
         label: "Very Rare (Quan Chi's Perfection)",
-        description: "Helping his new master he ensured that the soulnado would be stable until reunited with his brother and reknowst him",
+        description: "Helping his new master he ensured that the soulnado would be stable until reunited with his brother and reknowst him as his brother even if they share blood",
         image: "Noob Saibot Very Rare 3.png"
       },
 
