@@ -878,7 +878,63 @@ const killers = [
         label: "Very Rare (Fake Priest)",
         description: "Going to interview a family they posed as members of the church to find out more.",
         image: "Winchester Brothers Very Rare.jpg"
-      }
+      },
+    ]
+  },
+  {
+    name: "The Endoskeleton",
+    franchise: "Five Nights At Freddy's",
+    category: "Game",
+    powerName: "R&D",
+    powerDescription: "The Mimic can use multiple different from the entity to gain speed, detection, and one hits that downs survivors, which gains the endo more power to silently come up on survivors faster and harder.",
+    costumes: [
+      {
+        label: "Default (M1)",
+        description: "Being smashed by hsi creator cause him to gain a animalistic personality and cruel imposter like actions.",
+        image: "Mimic Default.webp"
+      },
+
+      {
+        label: "Very Rare (Ruined Endo)",
+        description: "The mimic waited till Cassie opened the door discovering not her friend but a old endo ready kill and escape.",
+        image: "Mimic Very Rare 1.webp"
+      },
+
+      {
+        label: "Very Rare (Chica's Party World)",
+        description: "Created by Fiona Murray for an new party entertainment companie it was bought out by Fazbear Entertainment and became a popular stable.",
+        image: "Mimic Very Rare 2.webp"
+      },
+
+      {
+        label: "Very Rare (Nurse Dollie)",
+        description: "Broken of its stand the Mimic chased after Arnold through even molten lava.",
+        image: "Mimic Very Rare 3.webp"
+      },
+
+      {
+        label: "Very Rare (Burned Costume)",
+        description: "He laid dorment for many years until unleashed upon the world again using a costume like in the old days.",
+        image: "Mimic Very Rare 4.webp",
+      },
+
+      {
+        label: "Very Rare (Mycelium Men)",
+        description: "A group of mushroom man that are one of many characters from Murray and Co.",
+        image: "Mimic Very Rare 5.webp"
+      },
+
+      {
+        label: "Very Rare (Cartoon Lion)",
+        description: "A Another character that lasted all the way to the Pizzaplex days decades later.",
+        image: "Mimic Very Rare 6.webp"
+      },
+
+      {
+        label: "Very Rare (M2RND)",
+        description: "Deep in Murray and Co was a prototype pizzaria for Fazbear Entertainment and there was the Mimic wearing a malgamation of characters of Fazbear and there new characters.",
+        image: "Mimic Very Rare 7.webp"
+      },
     ]
   },
 
