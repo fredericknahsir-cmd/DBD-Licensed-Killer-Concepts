@@ -1000,7 +1000,7 @@ const killers = [
         image: "Spawn Very Rare 5.jpg"
       },
     ]
-  }
+  },
 
 ];
 
