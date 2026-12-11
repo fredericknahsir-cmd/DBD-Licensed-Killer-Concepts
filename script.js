@@ -956,7 +956,7 @@ const killers = [
         image: "Jack Baker Very Rare.webp"
       },
     ]
-  }
+  },
 
 ];
 
