@@ -1001,6 +1001,23 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Slasher",
+    franchise: "Friday The 13th",
+    category: "movie",
+    powerName: "Curse of Crystal Lake",
+    powerDescription: "Jason can grab spears around the map to impale survivors and hinder them to gain ahead of them while also using the fog to teleport to pallets and breakable walls",
+    costumes: [
+      {
+        label: "Very Rare ()"
+      }
+      {
+        label: "Very Rare (Sackhead)",
+        description: "He wore this before adopting the iconic hockey mask his victims have seen before death.",
+        image: "The Slasher Very Rare 3.jpg"
+      },
+    ]
+  }
 
 ];
 
