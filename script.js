@@ -1009,8 +1009,11 @@ const killers = [
     powerDescription: "Jason can grab spears around the map to impale survivors and hinder them to gain ahead of them while also using the fog to teleport to pallets and breakable walls",
     costumes: [
       {
-        label: "Very Rare ()"
-      }
+        label: "Very Rare (Iconic Killer)",
+        description: "He had returnedfrom death twice and returned again with an iconic new look.",
+        image: "The Slasher Very Rare 4.png"
+      },
+
       {
         label: "Very Rare (Sackhead)",
         description: "He wore this before adopting the iconic hockey mask his victims have seen before death.",
