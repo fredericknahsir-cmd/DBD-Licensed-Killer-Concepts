@@ -957,6 +957,50 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Hellspawn",
+    franchise: "Spawn",
+    category: "movie",
+    powerName: "Hell's Soldier",
+    powerDescription: "Spawn can use his necroplasm to fire at survivors to damage and inflict them with hell fire and use chains to either fire guns or wrap around survivors and trap them till they break out.",
+    costumes: [
+      {
+        label: "Default (Hell's Soldier)",
+        description: "Once a savage mercenary who made a deal with Malbogia to return again as his soldier of Hell.",
+        image: "Spawn Default.jpg"
+      },
+
+      {
+        label: "Very Rare (Sir John Of York)",
+        description: "Replaces the spandex bodysuit with heavy gothic plate armor, chainmail, a horned knight's helmet, and broadswords.",
+        image: "Spawn Very Rare 1.jpg"
+      },
+
+      {
+        label: "Very Rare (Gunslinger)",
+        description: " Trades the superhero cape for a long, tattered red duster trench coat, a tall Old West hat, spurs, and dual revolvers.",
+        image: "Spawn Very Rare 2.jpg"
+      },
+
+      {
+        label: "Very Rare (Mil-Spawn)",
+        description: "Swaps the supernatural cloak for modern special-ops armor, night-vision gear, and a skull-patterned balaclava.",
+        image: "Spawn Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Tactical)",
+        descriptions: "A more amored bodysuit with grenades, extra guns, and a bandana but still keeping a menecing look.",
+        image: "Spawn Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (Classic)",
+        description: "The suit he first wore to punish those deserving of hell, while still longing for his wife.",
+        image: "Spawn Very Rare 5.jpg"
+      },
+    ]
+  }
 
 ];
 
