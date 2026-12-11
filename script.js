@@ -902,7 +902,7 @@ const killers = [
 
       {
         label: "Very Rare (Chica's Party World)",
-        description: "Created by Fiona Murray for an new party entertainment companie it was bought out by Fazbear Entertainment and became a popular stable.",
+        description: "Created by Fiona Murray for an new party entertainment company it was bought out by Fazbear Entertainment and became a popular stable.",
         image: "Mimic Very Rare 2.webp"
       },
 
@@ -926,7 +926,7 @@ const killers = [
 
       {
         label: "Very Rare (Cartoon Lion)",
-        description: "A Another character that lasted all the way to the Pizzaplex days decades later.",
+        description: "Another character that lasted all the way to the Pizzaplex days decades later.",
         image: "Mimic Very Rare 6.webp"
       },
 
