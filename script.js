@@ -886,7 +886,7 @@ const killers = [
     franchise: "Five Nights At Freddy's",
     category: "Game",
     powerName: "R&D",
-    powerDescription: "The Mimic can use multiple different from the entity to gain speed, detection, and one hits that downs survivors, which gains the endo more power to silently come up on survivors faster and harder.",
+    powerDescription: "The Mimic can use multiple different costumes from the entity to gain speed, detection, and one hits that downs survivors, which gains the endo more power to silently come up on survivors faster and harder.",
     costumes: [
       {
         label: "Default (M1)",
@@ -990,7 +990,7 @@ const killers = [
 
       {
         label: "Very Rare (Tactical)",
-        descriptions: "A more amored bodysuit with grenades, extra guns, and a bandana but still keeping a menecing look.",
+        description: "A more armored bodysuit with grenades, extra guns, and a bandana but still keeping a menacing look.",
         image: "Spawn Very Rare 4.png"
       },
 
@@ -1010,7 +1010,7 @@ const killers = [
     costumes: [
       {
         label: "Very Rare (Iconic Killer)",
-        description: "He had returnedfrom death twice and returned again with an iconic new look.",
+        description: "He had returned from death twice and came back with an iconic new look that all his victims would recognize and fear.",
         image: "The Slasher Very Rare 4.png"
       },
 
@@ -1018,6 +1018,66 @@ const killers = [
         label: "Very Rare (Sackhead)",
         description: "He wore this before adopting the iconic hockey mask his victims have seen before death.",
         image: "The Slasher Very Rare 3.jpg"
+      },
+
+      {
+        label: "Very Rare (Near Death)",
+        description: "Getting hit in the head with an axe could not even kill him let alone a mere hand wound.",
+        image: "The Slasher Very Rare 5.png"
+      },
+
+      {
+        label: "Very Rare (Imposter Killer)",
+        description: "He had lost his son and took the mantle of a prolific killer to take his rage out on the town.",
+        image: "The Slasher Very Rare 6 (2).png"
+      },
+
+      {
+        label: "Very Rare (Elusive Slasher)",
+        description: "After his killing of Jason Voorhees Tommy experianced nightmares of the monster that haunted him and his family.",
+        image: "The Slasher Very Rare 6.jpg"
+      },
+
+      {
+        label: "Very Rare (Lightning Resurrection)",
+        description: "Attempting to make sure Jason cannot come back Jarvis goes to his grave to fully destroy him only to make him more powerful.",
+        image: "The Slasher Very Rare 7.jpg"
+      },
+
+      {
+        label: "Very Rare (Decomposing killer)",
+        description: "He once again returned with a more zombie look and rotten body.",
+        image: "The Slasher Very Rare 8.webp"
+      },
+
+      {
+        label: "Very Rare (Big Apple murderer)",
+        description: "After his latest death he washed ashore to New York, with a new setting he found new victims.",
+        image: "The Slasher Very Rare 9.png"
+      },
+
+      {
+        label: "Legendary (Molting Body)",
+        description: "After years of dying and returning took a toll on his body so he required a new one.",
+        image: "The Slasher Very Rare 10.png"
+      },
+
+      {
+        label: "Very Rare (Horror Clash)",
+        description: "He went to Elm Street for who he thought was his mother but in truth a monster residing in dreams",
+        image: "The Slasher Very Rare 11.png"
+      },
+
+      {
+        label: "Legendary (Cybernetic Killer)",
+        description: "He was remade with the technology of the furture environment.",
+        image: "The Slasher Very Rare 12.webp"
+      },
+
+      {
+        label: "Very Rare (Captured Speciman)",
+        description: "He was captured by a military force only to accedently trap himself in ice for centuries.",
+        image: "The Slasher Very Rare 13.png"
       },
     ]
   }
