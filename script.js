@@ -1125,6 +1125,44 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Neighbor",
+    franchise: "Hello Neighbor",
+    category: "game",
+    powerName: "Neighbor's secret",
+    powerDescription: "The neighbor can rush towards survivors and trap them by by grabbing them and sending them to a small cage that inflicts them with effect that leaves them weakened and see visions of non real threats.",
+    costumes: [
+      {
+        label: "Default (Mourning Father)",
+        description: "A man mourning his wife and daughter with a son locked away and with many secrets to hold.",
+        image: "Mr. Peterson Default.webp"
+      },
+
+      {
+        label: "Very Rare (Inventor)",
+        description: "He was not just a father he was also a brilliant inventor making machines to keep others away.",
+        image: "Mr. Peterson Very Rare.webp"
+      },
+
+      {
+        label: "Very Rare (Devil Costume)",
+        description: "A costume representing the hidden secrets hidden in Theodore's house and life.",
+        image: "Mr. Peterson Very Rare 3.webp"
+      },
+
+      {
+        label: "Very Rare (Dark Secrets)",
+        description: "After years of mysterious Raven Brooks was abandon by half the town but not The Neighbor.",
+        image: "Mr. Peterson Very Rare 2.webp"
+      },
+
+      {
+        label: "Legendary (The Guest)",
+        description: "A strange humanoid with supernatural abilities and a unatural tie to the Peterson family.",
+        image: "Mr. Peterson Legendary.webp"
+      },
+    ]
+  }
 
 ];
 
