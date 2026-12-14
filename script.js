@@ -1081,7 +1081,44 @@ const killers = [
       },
     ]
   },
-  
+  {
+    name: "The Guardian",
+    franchise: "Bioshock",
+    category: "game",
+    powerName: "Sister's Protector",
+    powerDescription: "Big Daddy goes into a mass rush towards survivors and hit them against the wall with his shoulder.",
+    costumes: [
+      {
+        label: "Default (Big Daddy)",
+        description: "Created by Yi Suchong to from spliced subjects to at first maintenance now to protect the little sisters of Rapture.",
+        image: "Big Daddy Default.webp"
+      },
+
+      {
+        label: "Very Rare (Lancer)",
+        description: "Clad in sleeker golden-bronze armor, Lancers wield a high-tech ion laser and deploy blinding flash attacks to disorient threats.",
+        image: "Big Daddy Very Rare 3.png"
+      },
+
+      {
+        label: "Very Rare (Rumbler)",
+        description: "Introduced later in Rapture's civil war as splicers grew more heavily armed, the Rumbler was engineered specifically to counter groups of aggressive attackers.",
+        image: "Big Daddy Very Rare 4.png"
+      },
+
+      {
+        label: "Very Rare (Rosie)",
+        description: "Like the Bouncer, the Rosie began as a deep-sea maintenance worker designed for hull repairs before being reassigned to guard Little Sisters.",
+        image: "Big Daddy Very Rare 5.png"
+      },
+
+      {
+        label: "Very Rare (Alpha Series)",
+        description: "Each Alpha was psychologically bonded to a single Little Sister; if separated from her or if she died, the protector would fall into a coma, die, or go violently insane.",
+        image: "Big Daddy Very Rare.webp"
+      },
+    ]
+  },
 
 ];
 
