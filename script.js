@@ -1090,7 +1090,7 @@ const killers = [
     costumes: [
       {
         label: "Default (Big Daddy)",
-        description: "Created by Yi Suchong to from spliced subjects to at first maintenance now to protect the little sisters of Rapture.",
+        description: "Created by Yi Suchong from spliced subjects to at first maintenance now to protect the little sisters of Rapture.",
         image: "Big Daddy Default.webp"
       },
 
