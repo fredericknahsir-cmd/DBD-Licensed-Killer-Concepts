@@ -1117,6 +1117,12 @@ const killers = [
         description: "Each Alpha was psychologically bonded to a single Little Sister; if separated from her or if she died, the protector would fall into a coma, die, or go violently insane.",
         image: "Big Daddy Very Rare.webp"
       },
+
+      {
+        label: "Very Rare (Alpha Series Drill)",
+        description: "Alpha Series Drill is a detachable, fuel-powered melee weapon wielded exclusively by playable Alpha Series Big Daddies Subject Delta and Subject Sigma.",
+        image: "Big Daddy Very Rare 2.png"
+      },
     ]
   },
 
