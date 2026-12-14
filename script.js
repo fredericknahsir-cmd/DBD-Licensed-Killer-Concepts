@@ -1020,7 +1020,8 @@ const killers = [
         image: "The Slasher Very Rare 3.jpg"
       },
     ]
-  }
+  },
+  
 
 ];
 
