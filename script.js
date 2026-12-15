@@ -1168,7 +1168,7 @@ const killers = [
         image: "Mr. Peterson Legendary.webp"
       },
     ]
-  }
+  },
 
 ];
 
