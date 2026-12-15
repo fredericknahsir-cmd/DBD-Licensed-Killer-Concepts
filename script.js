@@ -1178,14 +1178,20 @@ const killers = [
     costumes: [
       {
         label: "Default (Demon's Prophet)",
-        description: "The Mad Maestro sacrificed many residents and play the old songs of the cycle so that his lord will free him from his inky body, not knowing it could never happen.",
+        description: "The Mad Maestro sacrificed many residents and played the old songs of the cycle so that his lord will free him from his inky body, not knowing it could never happen.",
         image: "Sammy Lawerence Default.webp"
       },
 
       {
-        label: "Very Rare (Silent Stalker)",
+        label: "Rare (Silent Stalker)",
         description: "He watched as Henry explored the music department waiting for the right moment to strike and sacrifice him.",
         image: "Sammy Lawerence Rare.png"
+      },
+
+      {
+        label: "Very Rare (Gun Slinging Prophet)",
+        description: "He came prepared to fire upon anyone that would dare disregard the lord of the Dark Puddles.",
+        image: "Sammy Lawerence Very Rare.png"
       },
     ]
   }
