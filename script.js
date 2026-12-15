@@ -1152,7 +1152,7 @@ const killers = [
 
       {
         label: "Very Rare (Dark Secrets)",
-        description: "After years of mysterious Raven Brooks was abandon by half the town but not The Neighbor.",
+        description: "After years of mysteries Raven Brooks was abandon by half the town but not The Neighbor.",
         image: "Mr. Peterson Very Rare 2.webp"
       },
 
