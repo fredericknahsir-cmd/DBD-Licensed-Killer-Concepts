@@ -1169,6 +1169,26 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Mad Maestro",
+    franchise: "Bendy and the Ink Machine",
+    category: "Game",
+    powerName: "Our Lord is Calling",
+    powerDescription: "Sammy can use the lost ones and searchers to grab them inflicting them with ink causing them to be slower and block the screen while Sammy can use his instruments around the map to gain flow allowing to teleport ahead closing the distence between his sacrifices.",
+    costumes: [
+      {
+        label: "Default (Demon's Prophet)",
+        description: "The Mad Maestro sacrificed many residents and play the old songs of the cycle so that his lord will free him from his inky body, not knowing it could never happen.",
+        image: "Sammy Lawerence Default.webp"
+      },
+
+      {
+        label: "Very Rare (Silent Stalker)",
+        description: "He watched as Henry explored the music department waiting for the right moment to strike and sacrifice him.",
+        image: "Sammy Lawerence Rare.png"
+      },
+    ]
+  }
 
 ];
 
