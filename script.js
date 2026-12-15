@@ -955,6 +955,12 @@ const killers = [
         description: "With the molds abilities Jack can survive anything no matter what despite how different he may look.",
         image: "Jack Baker Very Rare.webp"
       },
+
+      {
+        label: "Legendary (Lucas Baker)",
+        description: "A sadistic and and also mutated son of Jack and with a penchent for twisted games.",
+        image: "Jack Baker Legendary.webp"
+      },
     ]
   },
   {
@@ -1194,7 +1200,7 @@ const killers = [
         image: "Sammy Lawerence Very Rare.png"
       },
     ]
-  }
+  },
 
 ];
 
