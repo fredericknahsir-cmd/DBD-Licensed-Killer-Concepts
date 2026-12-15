@@ -1119,9 +1119,15 @@ const killers = [
       },
 
       {
-        label: "Very Rare (Alpha Series Drill)",
-        description: "Alpha Series Drill is a detachable, fuel-powered melee weapon wielded exclusively by playable Alpha Series Big Daddies Subject Delta and Subject Sigma.",
+        label: "Very Rare (Subject Delta)",
+        description: "Delta was like other Big Daddies but his bond to his little sister named Eleanor was more compassionate than what Sofia Lamb wanted.",
         image: "Big Daddy Very Rare 2.png"
+      },
+
+      {
+        label: "Legendary (Big Sister Eleanor)",
+        description: "After being taken by her mother Sofia, Eleanor was used for molding in her mother's image but with the aid of Delta she became a Big sister to free them escape Rapture.",
+        image: "Big Daddy Legendary.webp"
       },
     ]
   },
