@@ -284,6 +284,8 @@ const killers = [
     name: "The Hare",
     franchise: "The Walten Files",
     category: "internet",
+    chapterConcept: "The Walten Files",
+    chapterRole: "The Killer of this chapter concept",
     powerName:"Wonderland",
     powerDescription:
     "Bon can grab survivors with a vengence and stuff them into showtime preformers which gains him the ability to teleport to any showtime preformer in the map and gain a speed boost and a blood curling scream that allows him to leave his body to find them in the form of an Hare.",
@@ -1266,6 +1268,32 @@ const killers = [
         label: "Very Rare 2 (Shock and Awe)",
         description: "In the final home stretch Billy and Homelander will have their final battle Shock and awe, Blood and Bone, scorched Earth.",
         image: "billy Butcher Very Rare 2.png"
+      },
+    ]
+  },
+  {
+    name: "Sophie Walten",
+    franchise: "The Walten Files",
+    category: "Analog",
+    chapterConcept: "The Walten Files",
+    chapterRole: "Survivor of the same concept as The Hare",
+    costumes: [
+      {
+        label: "Default (Brighton'82)",
+        description: "A university jersey for students of Brighton, espacially Sophie and her her friends.",
+        image: "Sophie Walten Default.webp"
+      },
+
+      {
+        label: "Very Rare (BSI Uniform)",
+        description: "Uniform for the relocate project and their employees especially Sophie considering her involvment in its history.",
+        image: "Sophie Walten Very Rare.webp"
+      },
+
+      {
+        label: "Very Rare (BunnyHill'79)",
+        description: "A purple jacket with a white shirt reading BunnyHill college she would wear when working at the meat store.",
+        image: "Sophie Walten Very Rare 2.webp"
       },
     ]
   },
