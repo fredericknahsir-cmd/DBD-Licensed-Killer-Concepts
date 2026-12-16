@@ -3,6 +3,8 @@ const killers = [
     name: "The Cartoon",
     franchise: "Bendy and the Ink Machine",
     category: "game",
+    chapterConcept: "Bendy and the Ink Machine",
+    chapterRole: "Killer of this chapter concept",
     powerName: "Demon's Domain",
     powerDescription:
       "Multiple cutouts appear in the map, letting the Ink Demon see survivors anywhere. The Ink Demon can also teleport near them and grab survivors with ink eruptions from the ground.",
@@ -1219,6 +1221,8 @@ const killers = [
     name: "Henry Stein",
     franchise: "Bendy And The Ink Machine",
     category: "Game",
+    chapterConcept: "Bendy and the Ink Machine",
+    chapterRole: "Survivor of the same chapter concept as The Cartoon",
     costumes: [
       {
         label: "Default (Tired Animator)",
@@ -1285,6 +1289,13 @@ function renderKillers(filter = "all") {
             <h2>${escapeHtml(killer.name)}</h2>
             <span>${escapeHtml(killer.franchise)}</span>
           </div>
+          ${killer.chapterConcept ? `
+            <div class="chapter-concept">
+              <span class="chapter-label">Shared Chapter Concept</span>
+              <strong>${escapeHtml(killer.chapterConcept)}</strong>
+              ${killer.chapterRole ? `<p>${escapeHtml(killer.chapterRole)}</p>` : ""}
+            </div>
+          ` : ""}
           ${killer.powerName && killer.powerDescription ? `
             <div class="power-box">
               <h3>Power: ${escapeHtml(killer.powerName)}</h3>
