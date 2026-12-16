@@ -1201,6 +1201,20 @@ const killers = [
       },
     ]
   },
+  {
+    name: "The Researcher",
+    franchise: "Poppy Playtime",
+    category: "Game",
+    powerName: "Lets Make A Game Of You",
+    powerDescription: "Harley can use cameras around the map to find survivors to tag and use a spare body to attack while also being able to inflict survivors with the red mists inflicting survivors with fear.",
+    costumes: [
+      {
+        label: "Default (Bigger Body creator)",
+        description: "A brilliant but dangerous, with no humility scientist and the archetepe of all of the horrors of Playtime Co and their brutal experiments in a body created to further serve the company and their agendas.",
+        image: "Harley Sawyer Default.png"
+      },
+    ]
+  }
 
 ];
 
