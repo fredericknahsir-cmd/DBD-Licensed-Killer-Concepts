@@ -1215,6 +1215,24 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Henry Stein",
+    franchise: "Bendy And The Ink Machine",
+    category: "Game",
+    costumes: [
+      {
+        label: "Default (Tired Animator)",
+        description: "Once a well mannered animator now a man forever trapped in a world with the cartoons he created, by his former buisiness partner.",
+        image: "Henry Stein Default.png"
+      },
+
+      {
+        label: "Rare Headpiece (Helmet Lamp)",
+        description: "A helmet used to control the former artist into doing the warden's bidding while looking through the darkness.",
+        image: "Henry Stein Rare Headpiece.png"
+      },
+    ]
+  },
 
 ];
 
