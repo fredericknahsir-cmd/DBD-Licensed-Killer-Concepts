@@ -1214,7 +1214,7 @@ const killers = [
         image: "Harley Sawyer Default.png"
       },
     ]
-  }
+  },
 
 ];
 
