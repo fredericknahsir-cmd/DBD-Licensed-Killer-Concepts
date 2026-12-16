@@ -91,6 +91,8 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     creatorCredit: "Design by @ChloeImagination on Twitter",
     category: "game",
+    chapterConcept: "Five Nights At Freddy's",
+    chapterRole: "Survivor of the same chapter concept of The Animatronic",
     costumes: [
       {
         label: "Default (Security Corpse)",
@@ -227,6 +229,8 @@ const killers = [
     franchise: "The Boys",
     category: "TV",
     powerName:"Only man in the sky",
+    chapterConcept: "The Boys",
+    chapterRole: "The Killer of this chapter concept.",
     powerDescription:
     "Homelander can fly across the map and use his heat vision to burn survivors and objects in his path and use his X-ray vision to expose survivors.",
       costumes: [
@@ -591,6 +595,8 @@ const killers = [
     name: "The Animatronic",
     franchise: "Five Nights at Freddy's",
     category: "game",
+    chapterConcept: "Five Nights At Freddy's",
+    chapterRole: "Killer of this chapter concept",
     powerName: "Fazbear Fright",
     powerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
     costumes: [
@@ -1234,6 +1240,32 @@ const killers = [
         label: "Rare Headpiece (Helmet Lamp)",
         description: "A helmet used to control the former artist into doing the warden's bidding while looking through the darkness.",
         image: "Henry Stein Rare Headpiece.png"
+      },
+    ]
+  },
+  {
+    name: "Billy Butcher",
+    franchise: "The Boys",
+    category: "TV",
+    chapterConcept: "The Boys",
+    chapterRole: "Survivor of the same chapter concept as The Product",
+    costumes: [
+      {
+        label: "Default (Supe Bruiser)",
+        description: "Once a soldier now at war with Vought America and their homegrown Supes and corrupt ways of power.",
+        image: "Billy Butcher Default.webp"
+      },
+
+      {
+        label: "Very Rare (Hawain Shirt)",
+        description: "Hawain shirts were always his favorites even with out his trenchcoot.",
+        image: "Billy Butcher Very Rare.webp"
+      },
+
+      {
+        label: "Very Rare 2 (Shock and Awe)",
+        description: "In the final home stretch Billy and Homelander will have their final battle Shock and awe, Blood and Bone, scorched Earth.",
+        image: "billy Butcher Very Rare 2.png"
       },
     ]
   },
