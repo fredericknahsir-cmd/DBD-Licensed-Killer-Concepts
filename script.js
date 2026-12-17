@@ -1318,6 +1318,32 @@ const killers = [
         image: "Ethan Winters Very Rare.webp"
       },
     ]
+  },
+  {
+    name: "Tommy Jarvis",
+    franchise: "Friday The 13TH",
+    category: "Movie",
+    chapterConcept: "Friday The 13TH",
+    chapterRole: "Survivor of the same concept as The Slasher",
+    costumes: [
+      {
+        label: "Default (Ensuring Revenge)",
+        description: "Jarvis had went to the grave of his worst fears but unfortunally brought him back and must return him to hell.",
+        image: "Tommy Jarvis Default.jpg"
+      },
+
+      {
+        label: "Very Rare (Fresh Trauma)",
+        description: "Even years after his encounter with Jason, Tommy could not even sleep soundly without seeing the monster without medication.",
+        image: "Tommy Jarvis Very Rare.png"
+      },
+
+      {
+        label: "Very Rare (Turned Killer)",
+        description: "He had killed another killer but it changed nothing if anything it turned Tommy into another killer.",
+        image: "Tommy Jarvis Very Rare 2.png"
+      },
+    ]
   }
 
 ];
