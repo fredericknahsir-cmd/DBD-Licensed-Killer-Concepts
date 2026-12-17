@@ -952,6 +952,8 @@ const killers = [
     franchise: "Resident Evil",
     category: "game",
     powerName: "Welcome to the Family",
+    chapterConcept: "Resident Evil",
+    chapterRole: "Killer of this chapter concept",
     powerDescription: "With the mutations of the mold from Evaline, Jack can use it to infect the survivors building up his strength and speed with breakables and goe into a mad dash with his makeshift chainsaw where it instantly downs anyone.",
     costumes: [
       {
@@ -1297,6 +1299,26 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Ethan Winters",
+    franchise: "Resident Evil",
+    category: "Game",
+    chapterConcept: "Resident Evil",
+    chapterRole: "Survivor of the same concept as The Mold",
+    costumes: [
+      {
+        label: "Default (Facless Father)",
+        description:"He went on the hunt for his daughter but faced horrors far worse than before.",
+        image: "Ethan Winters Default.webp"
+      },
+
+      {
+        label: "Very Rare (Family Hazard)",
+        description: "Searching for his wife Ethan discovered a deeper plot than he anticipated when searching the house.",
+        image: "Ethan Winters Very Rare.webp"
+      },
+    ]
+  }
 
 ];
 
