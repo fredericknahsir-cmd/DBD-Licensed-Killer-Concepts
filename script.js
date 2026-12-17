@@ -208,7 +208,7 @@ const killers = [
     franchise: "My Bloody Valentine",
     category: "movie",
     chapterConcept: "My Bloody Valentine",
-    chapterRole: "Killer in this chapter concept.",
+    chapterRole: "Killer in this chapter concept with Sarah Palmer.",
     powerName:"Miner massacre",
     powerDescription:
     "Harry warden can use his pickaxe by throwing it impaling them but also losing his weapon until retrieved and can move to any mine shaft in the map all while adjusting his respirator to gain haste and undetectable.",
@@ -232,7 +232,7 @@ const killers = [
     category: "TV",
     powerName:"Only man in the sky",
     chapterConcept: "The Boys",
-    chapterRole: "The Killer of this chapter concept.",
+    chapterRole: "The Killer of this chapter concept with Billy Butcher.",
     powerDescription:
     "Homelander can fly across the map and use his heat vision to burn survivors and objects in his path and use his X-ray vision to expose survivors.",
       costumes: [
@@ -287,7 +287,7 @@ const killers = [
     franchise: "The Walten Files",
     category: "internet",
     chapterConcept: "The Walten Files",
-    chapterRole: "The Killer of this chapter concept",
+    chapterRole: "The Killer of this chapter concept with Sophie Walten.",
     powerName:"Wonderland",
     powerDescription:
     "Bon can grab survivors with a vengence and stuff them into showtime preformers which gains him the ability to teleport to any showtime preformer in the map and gain a speed boost and a blood curling scream that allows him to leave his body to find them in the form of an Hare.",
@@ -405,7 +405,7 @@ const killers = [
     franchise: "The Black Phone",
     category: "Movie",
     chapterConcept: "The Black Phone",
-    chapterRole: "Killer of the chapter concept",
+    chapterRole: "Killer of the chapter concept with Finney Blake",
     powerName: "The Tables have Turned",
     powerDescription: 
     "Bob can ice skate around the map to slash at survivors or grab them with his belt to drag them along the ground and bash them against the wall.",
@@ -452,7 +452,7 @@ const killers = [
     franchise: "A Nightmare on Elm Street",
     category: "Movie",
     chapterConcept: "A Nightmare On Elm Street",
-    chapterRole: "Killer of this chapter concept",
+    chapterRole: "Killer of this chapter concept with Nancy Thompson",
     powerName: "Dream Snare",
     powerDescription:
     "Freddy can use a snare directed at survivors to put them in the dream realm and the use fake pallets to also pull them in or damage them, survivors can wake themselfs up by going around the map and burns, splash water, and wake each other up to escape.",
@@ -552,7 +552,7 @@ const killers = [
     franchise: "Thanksgiving",
     category: "movie",
     chapterConcept: "Thanksgiving",
-    chapterRole: "killer in this chapter concept.",
+    chapterRole: "killer in this chapter concept with Jessica Wright.",
     powerName: "No Leftovers",
     powerDescription: "John Carver can dash forward at survivors and impale them with a pitchfork that can be summoned with the entity's influence and then put them in an oven to act as their hooked state and effect cooked.",
     costumes: [
@@ -606,7 +606,7 @@ const killers = [
     franchise: "Five Nights at Freddy's",
     category: "game",
     chapterConcept: "Five Nights At Freddy's",
-    chapterRole: "Killer of this chapter concept",
+    chapterRole: "Killer of this chapter concept with Micheal Afton.",
     powerName: "Fazbear Fright",
     powerDescription: "Springtrap can use a fire axe to throw at survivors and the be able to grab them with it in them and use security doors to get anywhere on the map.",
     costumes: [
@@ -961,7 +961,7 @@ const killers = [
     category: "game",
     powerName: "Welcome to the Family",
     chapterConcept: "Resident Evil",
-    chapterRole: "Killer of this chapter concept",
+    chapterRole: "Killer of this chapter concept with Ethan Winters",
     powerDescription: "With the mutations of the mold from Evaline, Jack can use it to infect the survivors building up his strength and speed with breakables and goe into a mad dash with his makeshift chainsaw where it instantly downs anyone.",
     costumes: [
       {
@@ -1032,7 +1032,7 @@ const killers = [
     franchise: "Friday The 13th",
     category: "movie",
     chapterConcept: "Friday The 13th",
-    chapterRole: "Killer of this chapter concept",
+    chapterRole: "Killer of this chapter concept with Tommy Jarvis.",
     powerName: "Curse of Crystal Lake",
     powerDescription: "Jason can grab spears around the map to impale survivors and hinder them to gain ahead of them while also using the fog to teleport to pallets and breakable walls",
     costumes: [
@@ -1203,7 +1203,7 @@ const killers = [
     category: "Game",
     powerName: "Our Lord is Calling",
     chapterConcept: "Bendy And The Ink Machine",
-    chapterRole: "Killer in this chapter concept",
+    chapterRole: "Killer in this chapter concept with Audrey Drew.",
     powerDescription: "Sammy can use the lost ones and searchers to grab them inflicting them with ink causing them to be slower and block the screen while Sammy can use his instruments around the map to gain flow allowing to teleport ahead closing the distence between his sacrifices.",
     costumes: [
       {
