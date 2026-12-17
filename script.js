@@ -1409,6 +1409,32 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Jessica Wright",
+    franchise: "Thanksgiving",
+    category: "Movie",
+    chapterConcept: "Thanksgiving",
+    chapterRole: "Survivor of the same concept as The Pilgrim.",
+    costumes: [
+      {
+        label: "Default (Regretful Daughter)",
+        description: "After the Black Friday massacre at the Right Mart owned by her father she went into regret after witnessing the casulaties.",
+        image: "Jessica Wright Default.webp"
+      },
+
+      {
+        label: "Very Rare (Fight Mart)",
+        description: "The Night at Right Mart marked the birth of a killer due to Jessica and her friends sneaking in the store causing mayhem for all.",
+        image: "jessica Wright Very Rare.png"
+      },
+
+      {
+        label: "Very Rare (Pilgrim Trap)",
+        description: "To stop the john Carver they arrange a trap to stop him at the parade but little did they know that Carver knew about the trap.",
+        image: "Jessica Wright Very Rare 2.png"
+      },
+    ]
+  }
 
 ];
 
