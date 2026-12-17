@@ -402,6 +402,8 @@ const killers = [
     name: "The Grabber",
     franchise: "The Black Phone",
     category: "Movie",
+    chapterConcept: "The Black Phone",
+    chapterRole: "Killer of the chapter concept",
     powerName: "The Tables have Turned",
     powerDescription: 
     "Bob can ice skate around the map to slash at survivors or grab them with his belt to drag them along the ground and bash them against the wall.",
@@ -447,6 +449,8 @@ const killers = [
     name: "The Nightmare",
     franchise: "A Nightmare on Elm Street",
     category: "Movie",
+    chapterConcept: "A Nightmare On Elm Street",
+    chapterRole: "Killer of this chapter concept",
     powerName: "Dream Snare",
     powerDescription:
     "Freddy can use a snare directed at survivors to put them in the dream realm and the use fake pallets to also pull them in or damage them, survivors can wake themselfs up by going around the map and burns, splash water, and wake each other up to escape.",
@@ -1023,6 +1027,8 @@ const killers = [
     name: "The Slasher",
     franchise: "Friday The 13th",
     category: "movie",
+    chapterConcept: "Friday The 13th",
+    chapterRole: "Killer of this chapter concept",
     powerName: "Curse of Crystal Lake",
     powerDescription: "Jason can grab spears around the map to impale survivors and hinder them to gain ahead of them while also using the fog to teleport to pallets and breakable walls",
     costumes: [
@@ -1344,7 +1350,65 @@ const killers = [
         image: "Tommy Jarvis Very Rare 2.png"
       },
     ]
-  }
+  },
+  {
+    name: "Nancy Thompson",
+    franchise: "A Nightmare On Elm Street",
+    category: "Movie",
+    chapterConcept: "A Nightmare On Elm Street",
+    chapterRole: "Survivor of the same concept as The Nighmare",
+    costumes: [
+      {
+        label: "Default (Dream Fearing Teen)",
+        description: "She had tried defend herself from Freddy's enless torment of her dreams",
+        image: "Nancy Thompson Default.webp"
+      },
+
+      {
+        label: "Very Rare (Dream Warrior)",
+        description: "Afters years of being free of krueger she had met the kids of of the parents for Freddy's killers and intended on stopping him again.",
+        image: "Nancy Thompson Very Rare.webp"
+      },
+
+      {
+        label: "Very Rare (Nancy's Pj's)",
+        description: "Burning herself was the only way to escaped the dream but luckily she became more prepaired for their next match.",
+        image: "Nancy Thompson Very Rare 2.webp"
+      },
+
+      {
+        label: "Very Rare (Heather Lagenkamp)",
+        description: "She was to be apart of another Elm Street movie only to discover a strange demon taking the form of fictional killer Freddy.",
+        image: "Nancy Thompson Very Rare 3.webp"
+      },
+    ]
+  },
+  {
+    name: "Finney Blake",
+    franchise: "The Black Phone",
+    category: "Movie",
+    chapterConcept: "The Black Phone",
+    chapterRole: "Survivor of the same concept as The Grabber.",
+    costumes: [
+      {
+        label: "Default (Winter Cabin)",
+        description: "He has tried to forget the experiance that scarred him for life but when the evil returned he tries his best to save his sister.",
+        image: "Finney Blake Default.webp"
+      },
+
+      {
+        label: "Very Rare (Captive Prisoner)",
+        description: "The outfit he wore taken by The Grabber and forced to find a wayb out with the aid of the past victims.",
+        image: "Finney Blake Very Rare.webp",
+      },
+
+      {
+        label: "Very Rare (School wear)",
+        description: "He would often avoid his bullies by running or with the aid of his sister.",
+        image: "Finney Blake Very Rare 2.webp"
+      },
+    ]
+  },
 
 ];
 
