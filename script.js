@@ -332,6 +332,8 @@ const killers = [
     name: "The Deadlights",
     franchise: "IT",
     category: "movie",
+    chapterConcept: "IT",
+    chapterRole: "Killer in the chapter concept with Bill Denbrough and Beverly Marsh.",
     powerName: "Lively Crowd",
     powerDescription: 
     "Pennywise can use illusions of other killers in the realm to raise the fear of the survivors which means he can copy their abilities to a degree and use his deadlights to freeze survivors in place.",
@@ -1466,7 +1468,7 @@ const killers = [
     franchise: "Bendy And The Ink Machine",
     category: "Game",
     chapterConcept: "Bendy And The Ink Machine",
-    chapterRole: "Survivor of the  same chapter as The Mad Maestro.",
+    chapterRole: "Survivor of the same chapter as The Mad Maestro.",
     costumes: [ 
     {
       label: "Default (Child Of Darkness)",
@@ -1478,6 +1480,46 @@ const killers = [
       label: "Very Rare (Archgate animator)",
       description: "She was a mere animator to Archgate Pictures and the characters of Bendy, until Wilson tricked her into entering the ink world he ruled with an iron fist.",
       image: "Audrey Drew Very Rare.webp"
+    },
+  ]
+},
+{
+  name: "Bill Denbrough",
+  franchise: "IT",
+  category: "Movie",
+  chapterConcept: "IT",
+  chapterRole: "Survivor of the same chapter as The Deadlights and Beverly Marsh.",
+  costumes: [
+    {
+      label: "Default (Returning Author)",
+      description: "After defating IT and avenging his brother, Bill returned with the Losers Club to kill IT again.",
+      image: "Bill Denbrough Default.png"
+    },
+
+    {
+      label: "Very Rare (Mini-Series)",
+      description: "He returned with his friends to reunite but he instead reunited with Pennywise.",
+      image: "Billy Denbrough Very Rare.webp"
+    },
+  ]
+},
+{
+  name: "Beverly Marsh",
+  franchise: "IT",
+  category: "Movie",
+  chapterConcept: "IT",
+  chapterRole: "Survivor of the same chapter as The Deadlights and Bill Denbrough.",
+  costumes: [
+    {
+      label: "Default (Fashion Designer)",
+      description: "Escaping another abusive person in her life she returns to Derry to meet old friends.",
+      image: "Beverly Marsh Default.webp"
+    },
+
+    {
+      label: "Very Rare (Mini-Series)",
+      description: "Returning to the Losers Club to fight against the evil that haunted her and her friends childhoods.",
+      image: "Beverly Marsh Very Rare.png"
     },
   ]
 }
