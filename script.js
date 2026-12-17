@@ -1202,6 +1202,8 @@ const killers = [
     franchise: "Bendy and the Ink Machine",
     category: "Game",
     powerName: "Our Lord is Calling",
+    chapterConcept: "Bendy And The Ink Machine",
+    chapterRole: "Killer in this chapter concept",
     powerDescription: "Sammy can use the lost ones and searchers to grab them inflicting them with ink causing them to be slower and block the screen while Sammy can use his instruments around the map to gain flow allowing to teleport ahead closing the distence between his sacrifices.",
     costumes: [
       {
@@ -1459,7 +1461,26 @@ const killers = [
       },
     ]
   },
+  {
+    name: "Audrey Drew",
+    franchise: "Bendy And The Ink Machine",
+    category: "Game",
+    chapterConcept: "Bendy And The Ink Machine",
+    chapterRole: "Survivor of the  same chapter as The Mad Maestro.",
+    costumes: [ 
+    {
+      label: "Default (Child Of Darkness)",
+      description: "When being pulled into the Cycle Audrey discovers her past and ties the studio and its maker.",
+      image: "Audrey Drew Default.png"
+    },
 
+    {
+      label: "Very Rare (Archgate animator)",
+      description: "She was a mere animator to Archgate Pictures and the characters of Bendy, until Wilson tricked her into entering the ink world he ruled with an iron fist.",
+      image: "Audrey Drew Very Rare.webp"
+    },
+  ]
+}
 ];
 
 const grid = document.querySelector("#killer-grid");
