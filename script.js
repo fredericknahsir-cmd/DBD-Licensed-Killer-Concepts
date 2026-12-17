@@ -179,7 +179,7 @@ const killers = [
       "Chainsawman can go into a mad and crazed frenzy able to dash across areas but be able to stop and change course and slash survivors.",
       costumes: [
         {
-          label: "Default (Public safety Devil Hunter)",
+          label: "Default (Public Safety Devil Hunter)",
           description: "A man who has made a contract with a devil to become a devil himself.",
           image: "Chainsaw Man Default.png"
         },
@@ -207,6 +207,8 @@ const killers = [
     name: "The Miner",
     franchise: "My Bloody Valentine",
     category: "movie",
+    chapterConcept: "My Bloody Valentine",
+    chapterRole: "Killer in this chapter concept.",
     powerName:"Miner massacre",
     powerDescription:
     "Harry warden can use his pickaxe by throwing it impaling them but also losing his weapon until retrieved and can move to any mine shaft in the map all while adjusting his respirator to gain haste and undetectable.",
@@ -1436,7 +1438,27 @@ const killers = [
         image: "Jessica Wright Very Rare 2.png"
       },
     ]
-  }
+  },
+  {
+    name: "Sarah Palmer",
+    franchise: "My Bloody Valentine",
+    category: "Movie",
+    chapterConcept: "My Bloody Valentine",
+    chapterRole: "Survivor of the same chapter as the miner.",
+    costumes: [
+      {
+        label: "Default (Love Triangle)",
+        description: "When her ex returns to town and works in the mines Sarah is caught between him and Axel while Harry warden returned to town.",
+        image: "Sarah Palmer Default.webp"
+      },
+
+      {
+        label: "Very Rare (SuperMarket owner)",
+        description: "She had escaped Harry Warden's massacre, years later she had a family as The Miner returned to Valentine Bluffs to kill again.",
+        image: "Sarah Palmer Very rare.webp"
+      },
+    ]
+  },
 
 ];
 
