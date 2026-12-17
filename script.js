@@ -549,6 +549,8 @@ const killers = [
     name: "The Pilgrim",
     franchise: "Thanksgiving",
     category: "movie",
+    chapterConcept: "Thanksgiving",
+    chapterRole: "killer in this chapter concept.",
     powerName: "No Leftovers",
     powerDescription: "John Carver can dash forward at survivors and impale them with a pitchfork that can be summoned with the entity's influence and then put them in an oven to act as their hooked state and effect cooked.",
     costumes: [
@@ -1366,7 +1368,7 @@ const killers = [
 
       {
         label: "Very Rare (Dream Warrior)",
-        description: "Afters years of being free of krueger she had met the kids of of the parents for Freddy's killers and intended on stopping him again.",
+        description: "Afters years of being free of krueger she had met the kids of the parents for Freddy's killers and intended on stopping him again.",
         image: "Nancy Thompson Very Rare.webp"
       },
 
@@ -1398,7 +1400,7 @@ const killers = [
 
       {
         label: "Very Rare (Captive Prisoner)",
-        description: "The outfit he wore taken by The Grabber and forced to find a wayb out with the aid of the past victims.",
+        description: "The outfit he wore taken by The Grabber and forced to find a way out with the aid of the past victims.",
         image: "Finney Blake Very Rare.webp",
       },
 
