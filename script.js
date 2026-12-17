@@ -1522,7 +1522,7 @@ const killers = [
       image: "Beverly Marsh Very Rare.png"
     },
   ]
-}
+},
 ];
 
 const grid = document.querySelector("#killer-grid");
